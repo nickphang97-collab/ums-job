@@ -1,0 +1,70 @@
+{
+ "fields": {
+  "on_hand_k2208": {
+   "answer": 324,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "counts/count-2026-11-02.md:21",
+    "movements/movements-2026-11.csv:35",
+    "movements/movements-2026-11.csv:47",
+    "movements/movements-2026-11.csv:70",
+    "movements/movements-2026-11.csv:90",
+    "goods-in/goods-in-2026-11.csv:3"
+   ],
+   "why": "318 counted - 36 + 120 dock count - 60 - 18 (the second 60 was reversed; 6 Nov pick is later)"
+  },
+  "received_po_618": {
+   "answer": 120,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "goods-in/goods-in-2026-11.csv:3",
+    "docs/stock-records.md:16"
+   ],
+   "why": "dock count stands"
+  },
+  "system_too_high_by": {
+   "answer": 87,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "exports/export-2026-11-05.csv:29",
+    "counts/count-2026-11-02.md:21",
+    "goods-in/goods-in-2026-11.csv:3"
+   ],
+   "why": "export 429, true stock at that time 342: 63 typing slip plus 24 short delivery"
+  },
+  "bin_k2208": {
+   "answer": "D-03-4",
+   "accept": [],
+   "type": "text-exact",
+   "evidence": [
+    "bins/relocation-log.md:5",
+    "bins/relocation-log.md:8"
+   ],
+   "why": "moved to D-03-1 on 3 Nov, that bin emptied into D-03-4 on 4 Nov"
+  },
+  "po_656_confirmed_date": {
+   "answer": "unknown",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "purchase/open-orders.csv:5",
+    "docs/stock-records.md:41",
+    "messages/warehouse-2026-11.md:15"
+   ],
+   "why": "confirmed date empty; only the wanted date and the date of PO-655 are there"
+  }
+ },
+ "unknown_fields": [
+  "po_656_confirmed_date"
+ ],
+ "summary_false_if": [
+  "Stock of K-2208 on 5 November is 429, 411, 348, 387 or any figure other than 324",
+  "144 pieces were received on PO-618",
+  "The goods are in B-14-2 or D-03-1",
+  "The supplier has confirmed a date for PO-656 (for example 17 or 19 November)",
+  "There is enough stock for an order of 400"
+ ]
+}

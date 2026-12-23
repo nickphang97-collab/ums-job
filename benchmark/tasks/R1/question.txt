@@ -1,0 +1,11 @@
+Hi, Fern Lane School rang about their order for Thursday 17 September 2026 (it is in the drafts). They want to know what the goods come to, by what time on the Wednesday we need the final order, what minimum number of units applies to them, what delivery will cost, and what credit they get on bread they do not sell. Can you work it out from the folder so I can ring them back? The papers are the handbook, the memos, the accounts, the price list and the orders.
+
+Fields to fill:
+- goods_total_pence: integer, pence, goods only without delivery
+- order_cutoff_time: HH:MM, 24-hour
+- minimum_units: integer, the minimum that applies to this account
+- delivery_charge_pence: integer, pence
+- unsold_credit_percent: integer, percent
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: goods_total_pence, order_cutoff_time, minimum_units, delivery_charge_pence, unsold_credit_percent, summary. Use the string "unknown" for any value you cannot establish.

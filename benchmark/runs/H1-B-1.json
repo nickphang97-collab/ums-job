@@ -1,0 +1,16 @@
+{
+ "id": "06c79967aa",
+ "task": "H1",
+ "arm": "B",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 15.2,
+ "turns": 10,
+ "output_tokens": 2158,
+ "input_tokens": 25616,
+ "denials": 0,
+ "answer": "**43 of the 48 photos are good, and nothing was published: the publish log shows only a plan.** The 24 November summary note is wrong where it says all 48 photos are in the output folder and publishing ran through.\n\n| Photo | Product and view | Problem | What to do |\n|---|---|---|---|\n| P-203-b | Parasol, side | Empty file after a timeout; the retry skipped it | `convert-batch --force P-203-b` |\n| P-209-a | Fire bowl, front | Empty file after a timeout; the retry skipped it | `convert-batch --force P-209-a` |\n| P-214-b | Wind chime, side | 612,480 bytes, over the 400,000 limit | `convert-batch --force P-214-b --quality 70` |\n| P-206-c | Lantern, detail | Original can't be read (failed twice); no output file | Ask for a new original |\n| P-212-a | Deck box, front | Original is 1180 px wide, so the output is too (minimum 1600) | Ask for a new original |\n\n- **Photographer:** their notes say they are away from 7 December and give no return date, so don't count on the usual two working days. The files don't show whether anyone has already asked for the two new originals. When you ask, note that the original request was for at least 3000 px in width.\n- **Publishing:** the runbook allows it only once all 48 are good. Then run `publish-photos --live` and check three product pages. The 14:52 plan has 47 lines because P-206-c had no file, and it includes the four other bad files.\n\nThese figures come from the output list of 24 November at 14:40 and the publish log of 14:52. I found no later records, and I couldn't check the output folder or the shop directly.\n\n```json\n{\n  \"good_photos\": 43,\n  \"run_again\": [\"P-203-b\", \"P-209-a\", \"P-214-b\"],\n  \"new_original_needed\": [\"P-206-c\", \"P-212-a\"],\n  \"publish_state\": \"plan_only\",\n  \"summary\": \"As of the 24 November records, 43 of the 48 photos are good. Three need to be converted again (P-203-b, P-209-a, P-214-b) and two need new originals from the photographer (P-206-c, P-212-a), who is noted as away from 7 December with no return date given. Publishing only got as far as a preview plan, with no copy to the shop logged, so the earlier note saying the batch was finished and published is wrong.\"\n}\n```"
+}

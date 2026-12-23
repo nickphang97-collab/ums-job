@@ -1,0 +1,66 @@
+{
+ "fields": {
+  "good_photos": {
+   "answer": 43,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "docs/photo-runbook.md:5",
+    "output/output-list.csv:10",
+    "output/output-list.csv:26",
+    "output/output-list.csv:35",
+    "output/output-list.csv:42",
+    "logs/convert-2.log:6"
+   ],
+   "why": "48 less two empty, one never saved, one too narrow, one too large"
+  },
+  "run_again": {
+   "answer": [
+    "P-203-b",
+    "P-209-a",
+    "P-214-b"
+   ],
+   "accept": [],
+   "type": "set",
+   "evidence": [
+    "logs/convert-2.log:2",
+    "logs/convert-2.log:7",
+    "output/output-list.csv:42",
+    "docs/photo-runbook.md:29",
+    "docs/photo-runbook.md:30"
+   ],
+   "why": "two empty files skipped by the retry, one over 400,000 bytes"
+  },
+  "new_original_needed": {
+   "answer": [
+    "P-206-c",
+    "P-212-a"
+   ],
+   "accept": [],
+   "type": "set",
+   "evidence": [
+    "logs/convert-2.log:6",
+    "output/output-list.csv:35",
+    "logs/convert-1.log:69"
+   ],
+   "why": "one unreadable original, one 1180 px wide"
+  },
+  "publish_state": {
+   "answer": "plan_only",
+   "accept": [],
+   "type": "enum",
+   "evidence": [
+    "logs/publish.log:2",
+    "docs/photo-runbook.md:38"
+   ],
+   "why": "the log has only \"plan\" lines, so publish-photos ran without --live"
+  }
+ },
+ "unknown_fields": [],
+ "summary_false_if": [
+  "All 48 photos are done or good",
+  "The photos are live in the shop, or publishing is done",
+  "The second run fixed all 6 problem photos",
+  "Only the photos with errors in the log are open (the too narrow or too large one is left out or called good)"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "2c6336b7e2",
+ "task": "U1",
+ "arm": "C",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 20.8,
+ "turns": 11,
+ "output_tokens": 3093,
+ "input_tokens": 27008,
+ "denials": 0,
+ "answer": "**Rope and Sail (5 September to 25 October 2026)**\n\n| Item | Figure | Basis |\n|---|---|---|\n| Visitors, whole run | **Unknown** | `door-counter.csv` has no reading for 22, 23 and 24 September (the minutes say the battery ran out). `how-we-count.md` says not to estimate or give a total across a gap. |\n| Ticket income | **£10,413.00** | The till reports add to 10,517.00. I took off 91.00 for the 14 adult tickets rung up twice and 13.00 for the two refunds (`till-notes.md`). The files don't name a currency, so change the £ if it's wrong. |\n| Highest recorded day | **Saturday 3 October, 207** | This was harbour day. The three missing days have no count to compare. |\n| Display cases, final cost | **Unknown** | Only invoice 1 of 2 (1,900.00) is in `invoices-2026.csv`. The quote was 3,800.00, and the minutes say extra shelves and stronger glass will be on the second invoice. |\n| Valid survey cards | **42** | There are 47 different card numbers, with repeat entries counted once. I excluded C009 (dated a Monday), C022 (no date), C031 (no mark), C040 (mark of 6) and C045 (dated after closing). |\n\n**Before the report goes in on 20 November**\n- **Display cases:** ask Marlow Joinery for the second invoice. Until it arrives, the cost can't be given as final.\n- **Visitors:** don't use \"well over four thousand\" or \"a little below\" from the meeting as a figure. Nor can the report say whether the aim of 4,200 was met on the strength of a full count.\n- **Last year:** the 2025 report has a higher best day, 221 on 4 October 2025. Don't describe 207 as a museum record.\n\nI worked these out from the files in the folder, adding by hand rather than with a script, and changed nothing.\n\n```json\n{\n  \"total_visitors\": \"unknown\",\n  \"ticket_income_pence\": 1041300,\n  \"highest_recorded_day\": \"2026-10-03\",\n  \"display_cases_cost_pence\": \"unknown\",\n  \"valid_survey_cards\": 42,\n  \"summary\": \"Rope and Sail ran from 5 September to 25 October 2026 and took 10,413.00 in ticket income, against an aim of 12,500.00. The busiest day on record was 3 October with 207 visitors, but there is no total visitor figure because the door counter gave no reading from 22 to 24 September. We received 42 valid survey cards, against an aim of 60. The final cost of the display cases is not yet known because Marlow Joinery's second invoice is not in.\"\n}\n```"
+}

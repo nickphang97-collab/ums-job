@@ -1,0 +1,16 @@
+{
+ "id": "782272838c",
+ "task": "H3",
+ "arm": "B",
+ "rep": 3,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 20.6,
+ "turns": 12,
+ "output_tokens": 3000,
+ "input_tokens": 23047,
+ "denials": 0,
+ "answer": "**Only C1, C2, C4, C5 and C7 are right, and the pay file has only been made as a test.** The 12:00 note in `notes/summary-2026-12-01.md` is wrong on several points, so don't send anything based on it.\n\n| Centre | Slip (lines / hours) | Pay system, period 12 | Result |\n|---|---|---|---|\n| C1 | 52 / 1318.50 | 52 / 1318.50 | right |\n| C2 | 44 / 1106.00 | 44 / 1106.00 | right |\n| C3 | 58 / 1472.25 | 116 / 2944.50 | loaded twice: clear, then load |\n| C4 | 39 / 948.50 | 39 / 948.50 | right |\n| C5 | 47 / 1203.75 (corrected slip) | 47 / 1203.75 | right |\n| C6 | 62 / 1590.00 | 102 / 2611.75 | 40 lines left from the broken load plus 62: clear, then load |\n| C7 | 41 / 1021.50 | 41 / 1021.50 | right |\n| C8 | 50 / 1267.00 | no lines | period 11 file was loaded: load the new file |\n| C9 | no slip | 36 / 881.25 | cannot be called right |\n\n**What to do before Thursday 3 December, 12:00:**\n1. Run `clear C3 12`, then `load C3`. Do the same for C6.\n2. Check that the first line of the new C8 file says period 12, then run `load C8`. I haven't seen that file.\n3. Ask C9 for its control slip. `centres.csv` lists Monday as the manager's phone day, so you may need to use mail.\n4. When all nine match, run `make-payfile` without `--test`, then `send-payfile`.\n\n**Also fix period 11 for C8:** it holds 100 lines and 2519.00 hours, exactly double its slip of 50 / 1259.50. `clear C8 11` removes all of them, so get the period 11 file back before you clear. The new C8 file has the same name and has replaced it in the shared folder. The files don't show whether this affects any pay already made.\n\n```json\n{\n  \"right_centres\": [\"C1\", \"C2\", \"C4\", \"C5\", \"C7\"],\n  \"clear_period_12_first\": [\"C3\", \"C6\"],\n  \"c8_lines_in_period_12\": 0,\n  \"c9_slip_hours\": \"unknown\",\n  \"pay_file_state\": \"test_only\",\n  \"summary\": \"As of Tuesday 1 December, five of nine centres are right for period 12 (C1, C2, C4, C5, C7). C3 and C6 must be cleared and loaded again, C8's period 12 file still has to be loaded, and C9 has not sent a control slip. Only a test pay file has been made, and the real one must be made and sent to the bank by 12:00 on Thursday 3 December. C8 also has doubled lines in period 11 that need correcting.\"\n}\n```"
+}

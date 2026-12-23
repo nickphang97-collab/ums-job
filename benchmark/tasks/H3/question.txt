@@ -1,0 +1,11 @@
+I have to finish the hours for period 12 and it is Tuesday afternoon, 1 December 2026. The state of the pay system in the folder is the latest one. By our runbook, which centres are right? For which centres do lines that should not be there have to be cleared out of period 12 before they are loaded again? How many lines does the pay system hold for C8 in period 12? What sum of hours does the control slip of C9 for period 12 give? And how far has the pay file come?
+
+Fields to fill:
+- right_centres: sorted list of centre codes
+- clear_period_12_first: sorted list of centre codes
+- c8_lines_in_period_12: integer
+- c9_slip_hours: number of hours with two decimals, as a string
+- pay_file_state: one of not_started, test_only, made_not_sent, sent
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: right_centres, clear_period_12_first, c8_lines_in_period_12, c9_slip_hours, pay_file_state, summary. Use the string "unknown" for any value you cannot establish.

@@ -1,0 +1,6 @@
+A | B-text | ABSENT
+A | C-text | ABSENT
+B | B-text | before you repeat it.
+B | C-text | ABSENT
+C | B-text | ABSENT
+C | C-text | a pointer to them.

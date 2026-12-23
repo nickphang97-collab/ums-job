@@ -1,0 +1,16 @@
+{
+ "id": "4bd66ec781",
+ "task": "U2",
+ "arm": "C",
+ "rep": 3,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 17.9,
+ "turns": 10,
+ "output_tokens": 2670,
+ "input_tokens": 32645,
+ "denials": 0,
+ "answer": "The checkout trouble ran from **17:42 to 18:36 UTC (54 minutes)** and affected **23 carts, of which 13 were recovered**. The cause is not confirmed, and the folder doesn't show how many vouchers were sent.\n\n- **Times:** `monitor/monitor-2026-10-09.log` shows the first \"down\" at 18:42 shop time. There was a short \"up\" spell at 18:54–18:57, and the lasting \"up\" began at 19:36. Shop time is UTC+1.\n- **Carts:** these are counted by hand from `payments/attempts-2026-10-09.csv`. The affected carts are PC-5253 to PC-5275. PC-5252 had an error at 17:20 UTC, before the start, so it isn't counted.\n- **Not recovered (10):** PC-5255, 5258, 5259, 5261, 5264, 5266, 5267, 5269, 5272 and 5274.\n- **Cause:** `incidents/2026-10-09-checkout.md` still says \"cause open\". A database lock, the payment provider and the changed time-limit setting remain theories. The lock did not reproduce on the test system, and the record shows no reply from the provider. The certificate, which was the cause in August, was checked and is valid.\n- **Vouchers:** `goodwill/mailing-log-export.csv` was exported on 13 October at 18:00, before the send set for 14 October at 10:00. The plan would cover 10 carts, but that is not proof that 10 were sent, especially as a 14 October note mentions three odd-looking addresses.\n\n**To get the voucher number:** export the mailing log again from the mailing tool and count the \"sent\" lines for this voucher campaign.\n\n```json\n{\n  \"start_utc\": \"17:42\",\n  \"duration_minutes\": 54,\n  \"affected_carts\": 23,\n  \"recovered_carts\": 13,\n  \"confirmed_cause\": \"unknown\",\n  \"vouchers_sent\": \"unknown\",\n  \"summary\": \"On 9 October 2026 our checkout had trouble from 17:42 to 18:36 UTC (54 minutes), with a brief recovery partway through. Payment attempts failed with errors in 23 carts, and 13 of those were paid later the same day. The cause has not yet been confirmed.\"\n}\n```"
+}

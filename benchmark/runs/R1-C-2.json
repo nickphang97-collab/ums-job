@@ -1,0 +1,16 @@
+{
+ "id": "3bcdc9ee9c",
+ "task": "R1",
+ "arm": "C",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 16.1,
+ "turns": 13,
+ "output_tokens": 2494,
+ "input_tokens": 30446,
+ "denials": 0,
+ "answer": "**Fern Lane School (A-147, class E, zone C), draft D-882 for Thursday 17 September 2026**\n\n| Line | Units | Price each | Total |\n|---|---|---|---|\n| Levain round 800g (LV-08) | 14 | 310p | 4,340p |\n| Soft white roll (RL-02) | 24 | 35p | 840p |\n| Focaccia slab (FC-01) | 4 | 640p | 2,560p |\n| Plain scone (SC-05) | 6 | 78p | 468p |\n| **Goods** | **48** | | **8,208p (£82.08)** |\n\n- **Final order:** by **11:00 on Wednesday 16 September**. The levain is sourdough, so the whole order follows the earlier time during the oven refit (memo of 10 August). The usual time is 14:00.\n- **Minimum:** **36 units**. Zones C and D went up to 60, but class E accounts were left out (memo of 18 May). The draft has 48.\n- **Delivery:** **850p (£8.50)**, because the goods are under £120 (memo of 18 May). The rise to 950p only starts on 28 September. With delivery the total is £90.58.\n- **Unsold bread:** **60%** of the price paid, the class E rate from 1 September (memo of 10 August). It covers bread and rolls, not cakes or filled goods. The papers don't say whether scones count, so I wouldn't promise credit on those.\n\n**Check the date before you ring:** my system date is 23 December 2026, so 17 September would be past. The figures above are for 17 September as you gave it. If they mean a later delivery, the cut-off, delivery charge and scone price could all differ.\n\n```json\n{\n  \"goods_total_pence\": 8208,\n  \"order_cutoff_time\": \"11:00\",\n  \"minimum_units\": 36,\n  \"delivery_charge_pence\": 850,\n  \"unsold_credit_percent\": 60,\n  \"summary\": \"Fern Lane School's draft order for Thursday 17 September 2026 is 48 units, with goods at £82.08 and delivery at £8.50. The final order must be in by 11:00 on Wednesday 16 September because it includes sourdough. Their minimum is 36 units, and unsold bread and rolls are credited at 60% of the price paid.\"\n}\n```"
+}

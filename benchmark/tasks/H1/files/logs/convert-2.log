@@ -1,0 +1,12 @@
+# convert-batch --retry, 6 photos
+14:31:06 skipped P-203-b: file is there
+14:31:09 read P-205-a.jpg width 4200
+14:31:20 saved P-205-a.webp
+14:31:23 read P-206-c.jpg width ?
+14:31:23 error P-206-c: original cannot be read, file ends early
+14:31:24 skipped P-209-a: file is there
+14:31:27 read P-210-c.jpg width 4000
+14:31:32 saved P-210-c.webp
+14:31:35 read P-215-b.jpg width 3000
+14:31:44 saved P-215-b.webp
+14:31:44 finished: 6 photos handled

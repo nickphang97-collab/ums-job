@@ -1,0 +1,12 @@
+Before the autumn sale I want the pages of our Brindle kettles (all product numbers beginning with KT) to be right for the goods we would send out today, 20 October 2026. What are the right power and net weight for KT-12, the right power and warranty for KT-14, and the right net weight for KT-15? And which of the kettle pages have at least one wrong figure (capacity, power, cord, weight or warranty) and need correcting?
+
+Fields to fill:
+- kt12_power_w: integer, watts
+- kt12_net_weight_g: integer, grams
+- kt14_power_w: integer, watts
+- kt14_warranty_months: integer, months
+- kt15_net_weight_g: integer, grams
+- pages_to_correct: sorted list of product numbers
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: kt12_power_w, kt12_net_weight_g, kt14_power_w, kt14_warranty_months, kt15_net_weight_g, pages_to_correct, summary. Use the string "unknown" for any value you cannot establish.

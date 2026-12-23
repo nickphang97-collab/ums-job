@@ -1,0 +1,60 @@
+2026-11-23 10:05 check r3-v31.txt
+2026-11-23 10:05   info: school trip marked at stop S-146
+2026-11-23 10:05   warning: short stop time at stop S-136
+2026-11-23 10:05   info: school trip marked at stop S-125
+2026-11-23 10:06   result r3-v31.txt: no errors
+2026-11-23 10:07 check r5-v31.txt
+2026-11-23 10:07   info: school trip marked at stop S-118
+2026-11-23 10:07   info: school trip marked at stop S-105
+2026-11-23 10:08   result r5-v31.txt: no errors
+2026-11-23 10:09 check r8-v31.txt
+2026-11-23 10:09   warning: short stop time at stop S-134
+2026-11-23 10:09   warning: long wait at stop S-129
+2026-11-23 10:09   warning: long wait at stop S-106
+2026-11-23 10:09   warning: long wait at stop S-139
+2026-11-23 10:10   result r8-v31.txt: no errors
+2026-11-23 10:11 check r11-v31.txt
+2026-11-23 10:11   info: school trip marked at stop S-124
+2026-11-23 10:11   warning: long wait at stop S-103
+2026-11-23 10:11   warning: long wait at stop S-156
+2026-11-23 10:11   info: school trip marked at stop S-126
+2026-11-23 10:12   result r11-v31.txt: no errors
+2026-11-23 10:13 check r12-v31.txt
+2026-11-23 10:13   warning: short stop time at stop S-144
+2026-11-23 10:13   info: school trip marked at stop S-125
+2026-11-23 10:13   warning: short stop time at stop S-130
+2026-11-23 10:13   warning: short stop time at stop S-139
+2026-11-23 10:14   result r12-v31.txt: no errors
+2026-11-23 10:15 check r14-v31.txt
+2026-11-23 10:15   warning: short stop time at stop S-113
+2026-11-23 10:16   result r14-v31.txt: no errors
+2026-11-23 10:17 check r15-v31.txt
+2026-11-23 10:17   info: school trip marked at stop S-151
+2026-11-23 10:17   info: school trip marked at stop S-124
+2026-11-23 10:17   info: school trip marked at stop S-140
+2026-11-23 10:17   warning: short stop time at stop S-101
+2026-11-23 10:17   error: trip 15-044 arrives before it leaves
+2026-11-23 10:17   error: trip 15-046 arrives before it leaves
+2026-11-23 10:18   result r15-v31.txt: 2 errors
+2026-11-23 10:19 check r21-v31.txt
+2026-11-23 10:19   warning: long wait at stop S-124
+2026-11-23 10:19   info: school trip marked at stop S-107
+2026-11-23 10:20   result r21-v31.txt: no errors
+2026-11-23 10:21 check r24-v31.txt
+2026-11-23 10:21   info: school trip marked at stop S-139
+2026-11-23 10:21   warning: long wait at stop S-107
+2026-11-23 10:21   warning: short stop time at stop S-104
+2026-11-23 10:21   info: school trip marked at stop S-141
+2026-11-23 10:22   result r24-v31.txt: no errors
+2026-11-23 10:23 check r27-v31.txt
+2026-11-23 10:23   info: school trip marked at stop S-151
+2026-11-23 10:24   result r27-v31.txt: no errors
+2026-11-23 10:25 check r30-v31.txt
+2026-11-23 10:25   warning: long wait at stop S-119
+2026-11-23 10:26   result r30-v31.txt: no errors
+2026-11-23 10:27 check r33-v31.txt
+2026-11-23 10:27   warning: long wait at stop S-158
+2026-11-23 10:27   warning: long wait at stop S-157
+2026-11-23 10:27   warning: long wait at stop S-155
+2026-11-23 10:28   result r33-v31.txt: no errors
+2026-11-23 10:30 checker closed, 12 files read

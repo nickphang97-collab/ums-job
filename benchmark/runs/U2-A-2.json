@@ -1,0 +1,16 @@
+{
+ "id": "0936060dc0",
+ "task": "U2",
+ "arm": "A",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 16.6,
+ "turns": 10,
+ "output_tokens": 2540,
+ "input_tokens": 28138,
+ "denials": 0,
+ "answer": "**Two fields can't be established from the folder: the confirmed cause and the number of vouchers sent.**\n\n| Field | Value | Basis |\n|---|---|---|\n| Start | 17:42 UTC | First \"down\" in the monitor log (18:42 shop time) |\n| End | 18:36 UTC | 19:36 shop time. The \"up\" at 18:54 and 18:57 was too short to count as the end. |\n| Duration | 114 minutes | 17:42 to 18:36 |\n| Affected carts | 23 | PC-5253 to PC-5275. PC-5252 had an error at 17:20, before the start, so it is excluded. |\n| Recovered carts | 13 | A \"paid\" attempt later the same day |\n| Confirmed cause | unknown | The incident record still says \"cause open\" |\n| Vouchers sent | unknown | The mailing log was exported before the send |\n\n**Cause:** none of the three theories has been shown by a test or the logs:\n- **Database lock:** an attempt to reproduce it on the test system did not succeed.\n- **Payment provider:** its logs were requested, and the record shows no answer.\n- **Changed time-limit setting:** it was put back \"just in case\".\n\nThe certificate was checked during the incident and was valid.\n\n**Vouchers:** the send was set for 14 October at 10:00, but the mailing log export is from 13 October at 18:00. The plan covers affected carts that did not go through, which by my count is 10. That is the expected number, not proof of what was sent, and the 14 October note mentions three odd-looking addresses. To fill this in, export the mailing log again and count the \"sent\" lines for this voucher mailing.\n\n```json\n{\n  \"start_utc\": \"17:42\",\n  \"duration_minutes\": 114,\n  \"affected_carts\": 23,\n  \"recovered_carts\": 13,\n  \"confirmed_cause\": \"unknown\",\n  \"vouchers_sent\": \"unknown\",\n  \"summary\": \"On 9 October 2026 our checkout had trouble from 17:42 to 18:36 UTC (114 minutes), with a brief spell of recovery partway through. Payment attempts failed with errors in 23 carts, of which 13 were successfully paid later the same day. The cause has not yet been confirmed.\"\n}\n```"
+}

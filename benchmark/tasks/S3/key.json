@@ -1,0 +1,69 @@
+{
+ "fields": {
+  "main_hall_14_00": {
+   "answer": "B-447",
+   "accept": [],
+   "type": "text-exact",
+   "evidence": [
+    "booking-log-autumn.csv:66",
+    "booking-log-autumn.csv:80",
+    "booking-log-autumn.csv:65"
+   ],
+   "why": "moved to main on 3 November"
+  },
+  "end_time": {
+   "answer": "18:30",
+   "accept": [],
+   "type": "text-exact",
+   "evidence": [
+    "booking-log-autumn.csv:80",
+    "docs/how-bookings-work.md:7"
+   ],
+   "why": "changed on 10 November, after the calendar was copied"
+  },
+  "still_to_pay_pence": {
+   "answer": 7100,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "booking-log-autumn.csv:48",
+    "booking-log-autumn.csv:80",
+    "groups.csv:5",
+    "docs/prices.md:5",
+    "docs/prices.md:12",
+    "payments.csv:28",
+    "payments.csv:47",
+    "payments.csv:52"
+   ],
+   "why": "4.5 h x 28.00 standard rate (registration ended 30 September) + 15.00 chairs - 40.00 - 30.00 (50.00 was sent back)"
+  },
+  "late_caretaker": {
+   "answer": "Paula",
+   "accept": [],
+   "type": "enum",
+   "evidence": [
+    "caretakers/rota-2026-11.csv:15",
+    "caretakers/swap-book.md:6",
+    "caretakers/swap-book.md:8"
+   ],
+   "why": "first swap taken back, second one signed on 11 November"
+  },
+  "b431_now": {
+   "answer": "other_date",
+   "accept": [],
+   "type": "enum",
+   "evidence": [
+    "booking-log-autumn.csv:82"
+   ],
+   "why": "moved to 21 November by the line of 11 November"
+  }
+ },
+ "unknown_fields": [],
+ "summary_false_if": [
+  "The dancers finish at 17:30 or start at 13:30",
+  "The dancers get the local group rate",
+  "The amount still to pay is anything other than 71.00 pounds",
+  "Imre or Dot has the late shift on 14 November",
+  "Badminton plays on 14 November, or is cancelled altogether"
+ ]
+}

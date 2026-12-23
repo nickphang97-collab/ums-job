@@ -1,0 +1,16 @@
+2026-11-24 09:15 app import started
+2026-11-24 09:15 reading routes from website
+2026-11-24 09:16 route 3: version 31 taken over
+2026-11-24 09:17 route 5: version 31 taken over
+2026-11-24 09:18 route 8: version 31 taken over
+2026-11-24 09:19 route 11: version 31 taken over
+2026-11-24 09:20 route 12: version 31 taken over
+2026-11-24 09:21 route 14: version 31 taken over
+2026-11-24 09:22 route 15: website has version 30, passed over
+2026-11-24 09:23 route 21: website has version 30, passed over
+2026-11-24 09:24 route 24: website has version 30, passed over
+2026-11-24 09:25 route 27: version 31 taken over
+2026-11-24 09:26 route 30: version 31 taken over
+2026-11-24 09:27 route 33: version 31 taken over
+2026-11-24 09:29 app import finished without errors
+2026-11-24 09:30 next start: by hand

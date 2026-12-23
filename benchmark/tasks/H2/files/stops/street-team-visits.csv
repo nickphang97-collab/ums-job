@@ -1,0 +1,44 @@
+date,stop,result,remark
+2026-11-24,S-101,hung,
+2026-11-24,S-102,hung,
+2026-11-24,S-103,hung,
+2026-11-24,S-104,not hung,frame locked, no key
+2026-11-24,S-105,hung,
+2026-11-24,S-106,hung,
+2026-11-24,S-107,hung,
+2026-11-24,S-108,hung,
+2026-11-24,S-109,not hung,road closed
+2026-11-24,S-110,hung,
+2026-11-24,S-111,hung,
+2026-11-24,S-112,hung,
+2026-11-24,S-113,not hung,frame locked, no key
+2026-11-24,S-114,hung,
+2026-11-24,S-115,hung,
+2026-11-24,S-116,hung,
+2026-11-24,S-117,hung,
+2026-11-24,S-118,hung,old sheet hung by mistake (version 30)
+2026-11-24,S-119,hung,
+2026-11-24,S-120,hung,
+2026-11-24,S-121,hung,
+2026-11-24,S-122,not hung,glass broken
+2026-11-24,S-123,hung,
+2026-11-24,S-124,hung,
+2026-11-24,S-125,hung,
+2026-11-24,S-126,hung,
+2026-11-24,S-127,not hung,road closed
+2026-11-24,S-128,hung,
+2026-11-24,S-129,hung,
+2026-11-24,S-130,hung,
+2026-11-24,S-131,not hung,no sheet in the bag
+2026-11-24,S-132,hung,
+2026-11-24,S-133,hung,
+2026-11-24,S-134,hung,
+2026-11-24,S-135,not hung,frame locked, no key
+2026-11-24,S-136,hung,
+2026-11-25,S-104,hung,key from the depot
+2026-11-25,S-109,not hung,still closed until 30 November
+2026-11-25,S-113,hung,key from the depot
+2026-11-25,S-122,not hung,glazier comes on Friday
+2026-11-25,S-127,hung,road open again
+2026-11-25,S-131,hung,
+2026-11-25,S-135,not hung,key does not fit

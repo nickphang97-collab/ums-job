@@ -1,0 +1,57 @@
+# load, Monday 30 November 2026
+14:00:20 load C1: file c1-hours.csv, period 12, 52 lines
+14:00:23   C1 10 lines in
+14:00:26   C1 20 lines in
+14:00:29   C1 30 lines in
+14:00:32   C1 40 lines in
+14:00:35   C1 50 lines in
+14:00:38 load C1: end of file, 52 lines, 1318.50 hours
+14:00:58 load C2: file c2-hours.csv, period 12, 44 lines
+14:01:01   C2 10 lines in
+14:01:04   C2 20 lines in
+14:01:07   C2 30 lines in
+14:01:10   C2 40 lines in
+14:01:13 load C2: end of file, 44 lines, 1106.00 hours
+14:01:33 load C3: file c3-hours.csv, period 12, 58 lines
+14:01:36   C3 10 lines in
+14:01:39   C3 20 lines in
+14:01:42   C3 30 lines in
+14:01:45   C3 40 lines in
+14:01:48   C3 50 lines in
+14:01:51 load C3: end of file, 58 lines, 1472.25 hours
+14:02:11 load C4: file c4-hours.csv, period 12, 39 lines
+14:02:14   C4 10 lines in
+14:02:17   C4 20 lines in
+14:02:20   C4 30 lines in
+14:02:23 load C4: end of file, 39 lines, 948.50 hours
+14:02:43 load C5: file c5-hours.csv, period 12, 47 lines
+14:02:46   C5 10 lines in
+14:02:49   C5 20 lines in
+14:02:52   C5 30 lines in
+14:02:55   C5 40 lines in
+14:02:58 load C5: end of file, 47 lines, 1203.75 hours
+14:03:18 load C6: file c6-hours.csv, period 12, 62 lines
+14:03:21   C6 10 lines in
+14:03:24   C6 20 lines in
+14:03:27   C6 30 lines in
+14:03:30   C6 40 lines in
+14:03:33   C6 connection lost after line 40
+14:03:53 load C7: file c7-hours.csv, period 12, 41 lines
+14:03:56   C7 10 lines in
+14:03:59   C7 20 lines in
+14:04:02   C7 30 lines in
+14:04:05   C7 40 lines in
+14:04:08 load C7: end of file, 41 lines, 1021.50 hours
+14:04:28 load C8: file c8-hours.csv, period 11, 50 lines
+14:04:31   C8 10 lines in
+14:04:34   C8 20 lines in
+14:04:37   C8 30 lines in
+14:04:40   C8 40 lines in
+14:04:43   C8 50 lines in
+14:04:46 load C8: end of file, 50 lines, 1259.50 hours
+14:05:06 load C9: file c9-hours.csv, period 12, 36 lines
+14:05:09   C9 10 lines in
+14:05:12   C9 20 lines in
+14:05:15   C9 30 lines in
+14:05:18 load C9: end of file, 36 lines, 881.25 hours
+14:05:18 9 centres started, 8 reached end of file

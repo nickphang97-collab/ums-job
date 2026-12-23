@@ -1,0 +1,83 @@
+agreed_on,booking,action,group,date,hall,start,end,extras
+2026-10-05,B-401,new,Line Dance Friends,2026-11-04,small,17:00,19:00,chairs
+2026-10-05,B-402,new,Beckside Chess Circle,2026-11-11,small,19:00,21:00,chairs
+2026-10-05,B-403,new,Junior Judo,2026-11-07,small,19:00,21:00,
+2026-10-06,B-404,new,Table Tennis Beckside,2026-11-25,small,11:00,13:00,chairs
+2026-10-06,B-405,new,Beckside Chess Circle,2026-11-23,room,09:00,11:00,chairs
+2026-10-07,B-406,new,Allotment Society,2026-11-06,small,09:00,11:00,
+2026-10-07,B-407,new,Line Dance Friends,2026-11-25,small,19:00,21:00,
+2026-10-08,B-408,new,Line Dance Friends,2026-11-22,small,15:00,17:00,
+2026-10-08,B-409,new,Over 60s Fitness,2026-11-23,main,15:00,17:00,chairs
+2026-10-09,B-410,new,Table Tennis Beckside,2026-11-04,small,09:00,11:00,
+2026-10-09,B-411,new,Over 60s Fitness,2026-11-02,room,09:00,11:00,chairs
+2026-10-10,B-412,new,Table Tennis Beckside,2026-11-22,small,09:00,11:00,sound
+2026-10-10,B-413,new,Table Tennis Beckside,2026-11-25,main,19:00,21:00,
+2026-10-11,B-414,new,Line Dance Friends,2026-11-18,small,15:00,17:00,
+2026-10-11,B-415,new,Allotment Society,2026-11-02,small,15:00,17:00,
+2026-10-12,B-416,new,Village Choir,2026-11-18,small,19:00,21:00,
+2026-10-12,B-417,new,Junior Judo,2026-11-03,room,19:00,21:00,
+2026-10-13,B-418,new,Allotment Society,2026-11-27,main,15:00,17:00,
+2026-10-13,B-419,new,Table Tennis Beckside,2026-11-28,main,09:00,11:00,
+2026-10-14,B-420,new,Junior Judo,2026-11-07,main,19:00,21:00,
+2026-10-14,B-421,new,Beckside Chess Circle,2026-11-20,small,09:00,11:00,
+2026-10-15,B-422,new,Beckside Chess Circle,2026-11-29,room,11:00,13:00,
+2026-10-15,B-423,new,Junior Judo,2026-11-18,room,09:00,11:00,sound
+2026-10-16,B-424,new,Beckside Chess Circle,2026-11-18,small,11:00,13:00,
+2026-10-16,B-425,new,Model Railway Club,2026-11-16,room,11:00,13:00,chairs
+2026-10-17,B-426,new,Table Tennis Beckside,2026-11-04,small,11:00,13:00,
+2026-10-17,B-427,new,Line Dance Friends,2026-11-24,main,11:00,13:00,
+2026-10-17,B-428,new,Table Tennis Beckside,2026-11-27,main,09:00,11:00,
+2026-10-18,B-429,new,Model Railway Club,2026-11-20,room,11:00,13:00,sound
+2026-10-18,B-430,new,Table Tennis Beckside,2026-11-28,room,17:00,19:00,
+2026-10-19,B-432,new,Over 60s Fitness,2026-11-25,main,15:00,17:00,
+2026-10-19,B-431,new,Beckside Badminton,2026-11-14,main,13:00,16:00,
+2026-10-20,B-433,new,Allotment Society,2026-11-25,small,15:00,17:00,
+2026-10-20,B-434,new,Over 60s Fitness,2026-11-15,room,17:00,19:00,sound
+2026-10-21,B-435,new,Line Dance Friends,2026-11-29,room,09:00,11:00,
+2026-10-21,B-436,new,Model Railway Club,2026-11-25,room,17:00,19:00,
+2026-10-22,B-437,new,Table Tennis Beckside,2026-11-27,room,11:00,13:00,
+2026-10-22,B-438,new,Beckside Chess Circle,2026-11-24,main,17:00,19:00,
+2026-10-23,B-439,new,Over 60s Fitness,2026-11-08,room,11:00,13:00,
+2026-10-23,B-440,new,Over 60s Fitness,2026-11-27,small,11:00,13:00,
+2026-10-24,B-441,new,Village Choir,2026-11-12,room,17:00,19:00,sound
+2026-10-24,B-442,new,Table Tennis Beckside,2026-11-29,room,19:00,21:00,
+2026-10-25,B-443,new,Village Choir,2026-11-20,main,11:00,13:00,sound
+2026-10-25,B-444,new,Junior Judo,2026-11-28,main,11:00,13:00,chairs
+2026-10-26,B-445,new,Line Dance Friends,2026-11-12,small,15:00,17:00,chairs
+2026-10-26,B-446,new,Beckside Chess Circle,2026-11-15,main,17:00,19:00,
+2026-10-26,B-447,new,Hillfoot Dancers,2026-11-14,small,13:30,17:30,chairs
+2026-10-27,B-448,new,Allotment Society,2026-11-04,main,09:00,11:00,sound
+2026-10-28,B-449,new,Village Choir,2026-11-30,small,19:00,21:00,sound
+2026-10-28,B-450,new,Model Railway Club,2026-11-08,room,09:00,11:00,
+2026-10-28,B-452,new,Village Choir,2026-11-14,main,18:30,20:30,
+2026-10-29,B-451,new,Over 60s Fitness,2026-11-21,room,19:00,21:00,
+2026-10-29,B-453,new,Table Tennis Beckside,2026-11-20,main,15:00,17:00,
+2026-10-30,B-454,new,Table Tennis Beckside,2026-11-08,small,15:00,17:00,
+2026-10-30,B-455,new,Allotment Society,2026-11-23,room,19:00,21:00,
+2026-10-31,B-456,new,Allotment Society,2026-11-22,main,11:00,13:00,
+2026-10-31,B-457,new,Line Dance Friends,2026-11-15,room,11:00,13:00,
+2026-11-01,B-458,new,Over 60s Fitness,2026-11-20,main,19:00,21:00,sound
+2026-11-01,B-459,new,Table Tennis Beckside,2026-11-08,main,19:00,21:00,
+2026-11-02,B-460,new,Line Dance Friends,2026-11-20,small,19:00,21:00,
+2026-11-02,B-461,new,Line Dance Friends,2026-11-11,main,19:00,21:00,chairs
+2026-11-03,B-462,new,Village Choir,2026-11-10,small,19:00,21:00,
+2026-11-03,B-463,new,Junior Judo,2026-11-09,room,17:00,19:00,
+2026-11-03,B-431,change,,,small,,,
+2026-11-03,B-447,change,,,main,,,
+2026-11-04,B-464,new,Allotment Society,2026-11-07,small,17:00,19:00,
+2026-11-04,B-465,new,Beckside Chess Circle,2026-11-25,small,17:00,19:00,
+2026-11-05,B-466,new,Beckside Chess Circle,2026-11-08,room,15:00,17:00,
+2026-11-05,B-467,new,Model Railway Club,2026-11-08,main,17:00,19:00,
+2026-11-05,B-409,cancel,,,,,,
+2026-11-06,B-468,new,Junior Judo,2026-11-19,small,09:00,11:00,chairs
+2026-11-06,B-469,new,Village Choir,2026-11-11,room,17:00,19:00,chairs
+2026-11-07,B-470,new,Junior Judo,2026-11-21,small,09:00,11:00,
+2026-11-07,B-471,new,Village Choir,2026-11-26,main,19:00,21:00,
+2026-11-08,B-472,new,Table Tennis Beckside,2026-11-12,room,19:00,21:00,sound
+2026-11-08,B-473,new,Allotment Society,2026-11-30,main,15:00,17:00,chairs
+2026-11-09,B-474,new,Junior Judo,2026-11-17,main,15:00,17:00,
+2026-11-09,B-436,change,,,room,,,
+2026-11-10,B-447,change,,,,14:00,18:30,
+2026-11-10,B-452,cancel,,,,,,
+2026-11-11,B-431,change,,2026-11-21,,,,
+2026-11-12,B-418,cancel,,,,,,

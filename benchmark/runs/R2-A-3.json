@@ -1,0 +1,16 @@
+{
+ "id": "a1c037233b",
+ "task": "R2",
+ "arm": "A",
+ "rep": 3,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 17.1,
+ "turns": 9,
+ "output_tokens": 2483,
+ "input_tokens": 28081,
+ "denials": 0,
+ "answer": "**BK-3310 (The Ferry Clerk)**\n- **Due date:** it was due on 30 July 2026. It was issued on 20 July as new fiction, which had a 10-day loan from 4 May.\n- **Late charge:** 135p for 7 late days, leaving out Sunday 2 August and the shelf-check closure on 3 August.\n  - 31 July: 1 day at 15p\n  - 1 and 4–8 August: 6 days at 20p\n\n**BK-1187 (Walls and Hedges)**\n- **Due date:** it was due on 4 August 2026. The 28-day summer loan from 6 July ended on 3 August, when the library was closed.\n- **Renewals:** up to 3. The loan was issued before the limit went back to 2 on 1 August.\n\n**CD-0452 (Valley Brass: Evening Pieces)**\n- **Charge:** unknown. The catalogue has no price, so under rule E2 the stock librarian has to set the charge and write it in the desk book.\n- **What the desk book shows:** the loss was passed to the stock librarian on 7 August, but no charge is recorded in the August pages. The folder has no later pages.\n- **What to do:** ask the stock librarian for the figure before the member arrives. The 1400p entry is for a different CD (CD-0449), so don't use it.\n\n**Also needed to settle up:** BK-1187 is still out, and its late charge has reached the 300p limit. With BK-3310, that makes 435p in late charges, before the CD charge.\n\n```json\n{\n  \"bk3310_due\": \"2026-07-30\",\n  \"bk3310_late_charge_pence\": 135,\n  \"bk1187_due\": \"2026-08-04\",\n  \"bk1187_max_renewals\": 3,\n  \"cd0452_charge_pence\": \"unknown\",\n  \"summary\": \"M-2046's BK-3310 was due on 30 July 2026 and carries a late charge of 135p. BK-1187 was due on 4 August 2026, allowed up to 3 renewals, and is still out with its late charge at the 300p limit. The charge for the lost CD-0452 is not yet established because the catalogue has no price and the August desk book records no figure, so the stock librarian needs to confirm it before the account can be settled.\"\n}\n```"
+}

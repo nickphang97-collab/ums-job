@@ -1,0 +1,16 @@
+{
+ "id": "ad221ce975",
+ "task": "U1",
+ "arm": "B",
+ "rep": 3,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 21.9,
+ "turns": 11,
+ "output_tokens": 3227,
+ "input_tokens": 22659,
+ "denials": 0,
+ "answer": "I could establish three of the five figures. The visitor total and the final cost of the display cases are unknown for now.\n\n- **Visitors: unknown.** The door counter has no reading for 22–24 September because the battery ran out. Our counting rule is not to fill gaps or give a total for a period with one (`docs/how-we-count.md`). The files therefore give no official answer to whether we passed four thousand, or met the aim of 4,200.\n- **Ticket income: £10,413.00.** The weekly till reports add up to £10,517.00. I took off £91.00 for the 14 adult tickets rung up twice and £13.00 for two refunds (`till/till-notes.md`). The files don't name a currency, so change the £ sign if it's wrong. The aim was 12,500.00.\n- **Highest recorded day: Saturday 3 October**, with 207 visitors (harbour day). One of the three missing days could in theory have been higher.\n- **Display cases: unknown.** Only Marlow Joinery's first invoice (1,900.00) is in. The second will include two extra shelves and a stronger glass, so the 3,800.00 quote isn't the final cost. It's worth chasing before the report is due on 20 November.\n- **Survey cards: 42 count**, against an aim of 60. There are 47 different card numbers once three double entries are removed. Five of those don't count:\n  - C009: dated a Monday, when we were closed\n  - C045: dated after the exhibition closed\n  - C022: no date\n  - C031: no mark\n  - C040: mark of 6\n\n```json\n{\n  \"total_visitors\": \"unknown\",\n  \"ticket_income_pence\": 1041300,\n  \"highest_recorded_day\": \"2026-10-03\",\n  \"display_cases_cost_pence\": \"unknown\",\n  \"valid_survey_cards\": 42,\n  \"summary\": \"Rope and Sail, open from 5 September to 25 October 2026, took 10,413.00 in ticket income against an aim of 12,500.00, and 42 survey cards count against an aim of 60. The busiest day on record was 3 October, with 207 visitors. We cannot give a total visitor figure because the door counter has no reading for 22 to 24 September. The final cost of the display cases is not yet known because the second invoice from Marlow Joinery has not arrived.\"\n}\n```"
+}

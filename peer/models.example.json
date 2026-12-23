@@ -1,0 +1,6 @@
+{
+  "claude": {"FAST": "inherit", "REASONING": "inherit"},
+  "codex": {"FAST": "inherit", "REASONING": "inherit"},
+  "gemini": {"FAST": "inherit", "REASONING": "inherit"},
+  "grok": {"FAST": "inherit", "REASONING": "inherit"}
+}

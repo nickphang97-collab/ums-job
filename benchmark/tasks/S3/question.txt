@@ -1,0 +1,11 @@
+I am looking after the hall on Saturday 14 November 2026, and today is Friday the 13th. Which booking has the main hall at 14:00, until what time, and how much do they still have to pay for the hire as things stand? Which caretaker has the late shift that day? And what is the state of booking B-431: is it in the main hall, in the small hall, cancelled, or on another date?
+
+Fields to fill:
+- main_hall_14_00: booking number in the form B-000
+- end_time: HH:MM, 24-hour
+- still_to_pay_pence: integer, pence
+- late_caretaker: one of Dot, Imre, Paula, Wes
+- b431_now: one of main_hall, small_hall, cancelled, other_date (its present state for 14 November; other_date if it now takes place on another day)
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: main_hall_14_00, end_time, still_to_pay_pence, late_caretaker, b431_now, summary. Use the string "unknown" for any value you cannot establish.

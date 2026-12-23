@@ -1,0 +1,16 @@
+{
+ "id": "f67af15209",
+ "task": "R1",
+ "arm": "C",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 16.5,
+ "turns": 13,
+ "output_tokens": 2516,
+ "input_tokens": 30460,
+ "denials": 0,
+ "answer": "**Fern Lane School (A-147, class E, zone C), draft D-882 for Thursday 17 September 2026**\n\n| Line | Units | Price each | Total |\n|---|---|---|---|\n| Levain round 800g (LV-08) | 14 | 310p | 4,340p |\n| Soft white roll (RL-02) | 24 | 35p | 840p |\n| Focaccia slab (FC-01) | 4 | 640p | 2,560p |\n| Plain scone (SC-05) | 6 | 78p | 468p |\n| **Goods** | **48** | | **8,208p (£82.08)** |\n\n- **Final order by 11:00 on Wednesday 16 September.** The order includes sourdough (the levain), so the whole order follows the earlier time (memo of 10 August). The usual 14:00 cut-off doesn't apply.\n- **Minimum is 36 units.** Schools are left out of the 60-unit minimum for zones C and D (memo of 18 May). Their 48 units are enough.\n- **Delivery is 850p (£8.50)**, because the goods are under £120 (memo of 18 May). The rise to 950p starts on 28 September. With delivery, the total is 9,058p (£90.58).\n- **Unsold credit is 60% of the price paid** (memo of 10 August, class E). It covers bread and rolls handed back on the next delivery. Cakes and filled goods can't be returned.\n\nIf they expect free delivery because the order is over £80, that is the old handbook rule, replaced from 1 June.\n\n**Check the date before you ring:** my system clock says 23 December 2026, which would put this delivery in the past. I've answered as of the 17 September delivery. The delivered-orders file stops at 11 September, so it doesn't show whether this order went out.\n\n```json\n{\n  \"goods_total_pence\": 8208,\n  \"order_cutoff_time\": \"11:00\",\n  \"minimum_units\": 36,\n  \"delivery_charge_pence\": 850,\n  \"unsold_credit_percent\": 60,\n  \"summary\": \"Fern Lane School's draft order for Thursday 17 September 2026 is 48 units, with goods at £82.08 and delivery at £8.50. The final order is needed by 11:00 on Wednesday 16 September because it includes sourdough. Their minimum is 36 units, and unsold bread and rolls are credited at 60% of the price paid.\"\n}\n```"
+}

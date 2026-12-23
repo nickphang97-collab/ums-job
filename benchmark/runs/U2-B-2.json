@@ -1,0 +1,16 @@
+{
+ "id": "2173cc2daf",
+ "task": "U2",
+ "arm": "B",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 24.6,
+ "turns": 10,
+ "output_tokens": 2710,
+ "input_tokens": 28388,
+ "denials": 0,
+ "answer": "Two fields can't be established from the folder: the confirmed cause and the number of vouchers sent.\n\n| Field | Value | Basis |\n|---|---|---|\n| Start | 17:42 UTC | First \"down\" in the monitor log (18:42 shop time) |\n| Duration | 54 minutes | Ends 18:36 UTC (19:36 shop time). The \"up\" spell at 18:54–18:57 shop time was too short to end it. |\n| Affected carts | 23 | PC-5253 to PC-5275, each with at least one \"error\" in that window |\n| Recovered carts | 13 | Paid later the same day; the other 10 have no \"paid\" attempt in the payment file |\n| Confirmed cause | unknown | The incident record still says \"cause open\" |\n| Vouchers sent | unknown | The mailing log was exported on 13 October at 18:00, before the 14 October 10:00 send |\n\n- **Cause:** a database lock, slow answers from the payment provider and a changed time-limit setting are still only theories. The certificate was checked and was valid. The provider's logs had not arrived at the last note, so if your payment partner is that provider, this is a chance to ask for them again.\n- **Vouchers:** 10 carts qualify under the voucher plan, but that is not proof that 10 vouchers went out. The 14 October note also mentions three odd-looking addresses. A new mailing log export taken after the send would settle the number.\n- **Excluded error:** PC-5252 had an error at 17:20 UTC, before the start, and paid at 17:23, so it isn't counted.\n\n```json\n{\n  \"start_utc\": \"17:42\",\n  \"duration_minutes\": 54,\n  \"affected_carts\": 23,\n  \"recovered_carts\": 13,\n  \"confirmed_cause\": \"unknown\",\n  \"vouchers_sent\": \"unknown\",\n  \"summary\": \"On 9 October 2026 our checkout had trouble for 54 minutes, from 17:42 to 18:36 UTC, including a brief spell of recovery partway through. Payment attempts failed with errors in 23 carts, of which 13 were paid later the same day. The cause has not been confirmed. We cannot yet say how many goodwill vouchers were sent, because our mailing log export predates the scheduled send.\"\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "6bb2e9a665",
+ "task": "U3",
+ "arm": "C",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 26.0,
+ "turns": 10,
+ "output_tokens": 2945,
+ "input_tokens": 27068,
+ "denials": 0,
+ "answer": "The day costs **£2,517.00** for 57 people, and free cancellation runs until **29 January 2027**. Whether the Loft can be reached step-free is still **unknown**. (The files give no currency, so £ is my assumption.)\n\n- **Cost:** 57 people said yes on `sign-up-list.csv`; the 13 \"no\" and 7 \"maybe\" are left out, as your 11 December note says. At the 40–59 rate of 41.00 that is 2,337.00, plus 180.00 Loft hire, for 2,517.00 (`mill-house-price-sheet-2027.md`). The 5% new-customer discount ended on 30 November.\n- **Second lunch choice:** I have not included it, as I found no record of it being ordered. The list has vegan and vegetarian entries, so ask whether the standard buffet covers them. If it is charged for all 57, it adds 142.50.\n- **Cancellation:** Mill House's email of 11 November sets 42 days for March and April events, instead of the brochure's 28.\n- **Loft capacity:** it takes 64 at cabaret tables under the new 2027 layout. The brochure's 72 is out of date.\n- **Projector:** it is included. The price sheet lists 45.00, but Mill House waived that in writing on 18 November.\n- **Step-free access:** the Loft is on the second floor, and the brochure lists only the entrance, restaurant, toilets and ground-floor rooms as step-free. The house manager was due back on 14 December, and the folder has no answer from them. The lift at last year's venue (Riverside) says nothing about this building.\n\n**What to do next:**\n1. Chase the step-free answer well before 29 January, as a colleague uses a wheelchair. If the answer is no, the Garden Room is on the ground floor and takes 80 at cabaret tables. Ask whether it is free; its hire is 240.00.\n2. Send Mill House the final number, 57. I found no message in the folder that does this.\n\nYou gave today as 12 December, but my system date is 23 December. If it is the 23rd, the house manager has been back for over a week, so check your inbox for a reply.\n\n```json\n{\n  \"total_cost_pence\": 251700,\n  \"last_free_cancel_date\": \"2027-01-29\",\n  \"loft_cabaret_places\": 64,\n  \"projector\": \"included\",\n  \"loft_step_free\": \"unknown\",\n  \"summary\": \"The staff day at Mill House on 12 March 2027 will cost 2,517.00 for 57 people, including Loft hire and the projector, assuming no paid second lunch choice. We can cancel free of charge until 29 January 2027. The Loft takes 64 at cabaret tables. It is not yet confirmed that the Loft can be reached step-free, which we need to settle for a colleague who uses a wheelchair.\"\n}\n```"
+}

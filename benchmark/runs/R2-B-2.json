@@ -1,0 +1,16 @@
+{
+ "id": "0f9852b1f2",
+ "task": "R2",
+ "arm": "B",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 16.6,
+ "turns": 9,
+ "output_tokens": 2359,
+ "input_tokens": 28299,
+ "denials": 0,
+ "answer": "**One figure is missing: the charge for the lost CD-0452 can't be established from these files.** Its catalogue record has no price, so under rule E2 the stock librarian sets the charge and writes it in the desk book. The August desk book shows only that it was passed to them on 7 August, with no amount. Ask the stock librarian, or check any later desk book, before M-2046 comes in.\n\n**BK-3310 (The Ferry Clerk, new fiction)**\n- It was issued on 20 July for 10 days (change 3.2), so it was **due 30 July 2026**.\n- The **late charge is 135p**:\n  - 31 July: 1 day at 15p.\n  - 1 August and 4–8 August: 6 days at 20p (change 3.4).\n  - 2 August (Sunday) and 3 August (shelf check) are not counted.\n\n**BK-1187 (Walls and Hedges, adult non-fiction)**\n- It was issued on 6 July as a 28-day summer loan. That ends on 3 August, a closed day, so it was **due 4 August 2026**.\n- The loan allows **up to 3 renewals**. The cut back to 2 applies only to items issued from 1 August.\n\n**For settling up:** you didn't ask for this, but BK-1187 is still shown as out. If it was never renewed (I see no renewal recorded), its late charge has reached the 300p cap. That would be in addition to the 135p.\n\n```json\n{\n  \"bk3310_due\": \"2026-07-30\",\n  \"bk3310_late_charge_pence\": 135,\n  \"bk1187_due\": \"2026-08-04\",\n  \"bk1187_max_renewals\": 3,\n  \"cd0452_charge_pence\": \"unknown\",\n  \"summary\": \"For member M-2046, BK-3310 was due on 30 July 2026 and carries a late charge of 135 pence. BK-1187 was due on 4 August 2026 under the original loan, which allows up to 3 renewals, and it is still shown as out. The charge for the lost CD-0452 is unknown because the catalogue has no price and the August desk book records no amount set by the stock librarian.\"\n}\n```"
+}

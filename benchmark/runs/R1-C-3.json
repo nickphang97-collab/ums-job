@@ -1,0 +1,16 @@
+{
+ "id": "deb7cf96e0",
+ "task": "R1",
+ "arm": "C",
+ "rep": 3,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 16.7,
+ "turns": 13,
+ "output_tokens": 2523,
+ "input_tokens": 30488,
+ "denials": 0,
+ "answer": "**Before you ring:** today's date here is 23 December 2026, so Thursday 17 September has already passed. The delivery records stop at 11 September, so I can't tell whether this order went out. The figures below are what applied to a 17 September delivery; if the school means a new date, they need reworking.\n\nThe order is draft D-882, account A-147 (class E, zone C). Don't confuse it with A-174, Fern Lane Cafe.\n\n| Item | Units | Price each (p) | Line total (p) |\n|---|---|---|---|\n| Levain round 800g (LV-08, sourdough) | 14 | 310 | 4,340 |\n| Soft white roll (RL-02) | 24 | 35 | 840 |\n| Focaccia slab (FC-01) | 4 | 640 | 2,560 |\n| Plain scone (SC-05) | 6 | 78 | 468 |\n| **Total** | **48** | | **8,208** (£82.08) |\n\n- **Cut-off: 11:00 on Wednesday 16 September.** The order contains sourdough, so the 10 August memo's oven-refit rule applies to the whole order, in place of the usual 14:00.\n- **Minimum: 36 units.** The 18 May memo leaves schools out of the 60-unit minimum for zones C and D. The order has 48.\n- **Delivery: 850p (£8.50).** The goods are under 12,000p. The rise to 950p in the 14 September memo only starts on 28 September.\n- **Unsold bread credit: 60% of the price paid**, under the 10 August memo for schools. It covers bread and rolls, not cakes or filled goods. I infer the scones don't count as bread, but the handbook doesn't say.\n- **Scone price:** 78p is right for 17 September; 84p starts on 1 October.\n\n```json\n{\n  \"goods_total_pence\": 8208,\n  \"order_cutoff_time\": \"11:00\",\n  \"minimum_units\": 36,\n  \"delivery_charge_pence\": 850,\n  \"unsold_credit_percent\": 60,\n  \"summary\": \"Fern Lane School's order for Thursday 17 September 2026 (48 units) comes to £82.08 for goods, plus £8.50 delivery. Because it includes sourdough, the final order was due by 11:00 on Wednesday 16 September, and the minimum for this account is 36 units. Unsold bread and rolls are credited at 60% of the price paid. That delivery date is now past, so please check whether the order went out or whether the school means a new date.\"\n}\n```"
+}

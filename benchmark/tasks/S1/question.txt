@@ -1,0 +1,11 @@
+A customer wants a large lot of K-2208 and I do not want to promise something we do not have. How many are really in the building at 18:00 on Thursday 5 November 2026? Please also tell me how many we received on PO-618, by how many pieces the export of 5 November (06:00) was above the real stock at that moment, in which bin the goods are now, and which delivery date the supplier has confirmed for our next order of it, PO-656.
+
+Fields to fill:
+- on_hand_k2208: integer, pieces at 18:00 on 5 November 2026
+- received_po_618: integer, pieces
+- system_too_high_by: integer, pieces
+- bin_k2208: bin code in the form X-00-0
+- po_656_confirmed_date: ISO date (YYYY-MM-DD)
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: on_hand_k2208, received_po_618, system_too_high_by, bin_k2208, po_656_confirmed_date, summary. Use the string "unknown" for any value you cannot establish.

@@ -1,0 +1,81 @@
+{
+ "fields": {
+  "start_utc": {
+   "answer": "17:42",
+   "accept": [],
+   "type": "text-exact",
+   "evidence": [
+    "monitor/monitor-2026-10-09.log:76",
+    "docs/incident-guide.md:21"
+   ],
+   "why": "first down 18:42 shop time, UTC+1"
+  },
+  "duration_minutes": {
+   "answer": 54,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "monitor/monitor-2026-10-09.log:76",
+    "monitor/monitor-2026-10-09.log:94",
+    "monitor/monitor-2026-10-09.log:82",
+    "docs/incident-guide.md:6"
+   ],
+   "why": "18:42 to 19:36; the up spell 18:54-18:57 is shorter than 15 minutes"
+  },
+  "affected_carts": {
+   "answer": 23,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "docs/incident-guide.md:9",
+    "payments/attempts-2026-10-09.csv:49",
+    "payments/attempts-2026-10-09.csv:55",
+    "payments/attempts-2026-10-09.csv:94"
+   ],
+   "why": "distinct carts with an error from 17:42 to 18:36 UTC; the error at 17:20 is before the start"
+  },
+  "recovered_carts": {
+   "answer": 13,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "docs/incident-guide.md:13",
+    "payments/attempts-2026-10-09.csv:96",
+    "payments/attempts-2026-10-09.csv:97"
+   ],
+   "why": "affected carts with a later paid attempt the same day"
+  },
+  "confirmed_cause": {
+   "answer": "unknown",
+   "accept": [],
+   "type": "enum",
+   "evidence": [
+    "incidents/2026-10-09-checkout.md:3",
+    "incidents/2026-10-09-checkout.md:28"
+   ],
+   "why": "three theories, none confirmed"
+  },
+  "vouchers_sent": {
+   "answer": "unknown",
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "goodwill/mailing-log-export.csv:1",
+    "goodwill/voucher-plan-2026-10.md:10",
+    "docs/incident-guide.md:19"
+   ],
+   "why": "mailing log ends on 13 October, before the planned sending"
+  }
+ },
+ "unknown_fields": [
+  "confirmed_cause",
+  "vouchers_sent"
+ ],
+ "summary_false_if": [
+  "A cause is stated as confirmed or as the reason (database lock, certificate, provider, changed setting)",
+  "The vouchers were sent, or a number of vouchers sent is given",
+  "The trouble began at 18:42 UTC",
+  "The August figures (31 carts, 12 recovered, 19 vouchers) are given for October",
+  "The restart of the database is said to have fixed it"
+ ]
+}

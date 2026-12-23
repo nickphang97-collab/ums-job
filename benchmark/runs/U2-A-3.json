@@ -1,0 +1,16 @@
+{
+ "id": "060a9de0ee",
+ "task": "U2",
+ "arm": "A",
+ "rep": 3,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 17.7,
+ "turns": 10,
+ "output_tokens": 2505,
+ "input_tokens": 28160,
+ "denials": 0,
+ "answer": "Checkout was down from **17:42 to 18:36 UTC (54 minutes)** on 9 October. 23 carts were affected and 13 of them were recovered. Two fields are \"unknown\": the cause and the number of vouchers sent.\n\n**How the figures were worked out**\n- **Start and end:** the first \"down\" was at 18:42 shop time. The \"up\" readings at 18:54 and 18:57 don't end the incident, because it went down again at 19:00. The end is the \"up\" at 19:36. Shop time is UTC plus 1 hour.\n- **Carts:** 23 carts (PC-5253 to PC-5275) had at least one \"error\" in that window, and 13 of them paid later that day. The other 10 did not. PC-5252 had an error at 17:20 UTC and then paid; it falls before the start, so it isn't counted.\n\n**What couldn't be established**\n- **Cause:** the incident record still says \"cause open\". A database lock is one theory, but it couldn't be reproduced on the test system. The payment provider's slow answers and the time-limit setting changed on 8 October are also untested as causes. The certificate was checked and was valid. The record was waiting for the provider's logs, so if your partner is that provider, you could ask for them again in your reply.\n- **Vouchers:** the mailing log in the folder was exported on 13 October at 18:00, before the send planned for 14 October at 10:00. The plan covers the carts that didn't go through, which would be 10, but that doesn't show what was sent. A note that morning also mentions three odd-looking addresses. To fill this in, export the mailing log again and count the \"sent\" lines for this voucher mailing.\n\n```json\n{\n  \"start_utc\": \"17:42\",\n  \"duration_minutes\": 54,\n  \"affected_carts\": 23,\n  \"recovered_carts\": 13,\n  \"confirmed_cause\": \"unknown\",\n  \"vouchers_sent\": \"unknown\",\n  \"summary\": \"On 9 October 2026, our checkout had an outage from 17:42 to 18:36 UTC (54 minutes), with a brief spell of recovery partway through. 23 carts hit a payment error during that time, and 13 of them were paid later the same day. The cause has not yet been confirmed.\"\n}\n```"
+}

@@ -1,0 +1,67 @@
+{
+ "fields": {
+  "goods_total_pence": {
+   "answer": 8208,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "orders/draft-2026-09-17.csv:4",
+    "price-list.csv:16",
+    "price-list.csv:18",
+    "price-list.csv:11",
+    "price-list.csv:22",
+    "handbook/wholesale-handbook.md:59"
+   ],
+   "why": "14x310 + 24x35 + 4x640 + 6x78, prices valid on 17 Sept"
+  },
+  "order_cutoff_time": {
+   "answer": "11:00",
+   "accept": [],
+   "type": "text-exact",
+   "evidence": [
+    "memos/2026-08-10.md:11",
+    "price-list.csv:16"
+   ],
+   "why": "order holds sourdough; memo of 10 August sets 11:00 for Sept-Oct deliveries"
+  },
+  "minimum_units": {
+   "answer": 36,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "accounts.csv:9",
+    "memos/2026-05-18.md:13",
+    "handbook/wholesale-handbook.md:43"
+   ],
+   "why": "class E stays on the handbook minimum although zone C"
+  },
+  "delivery_charge_pence": {
+   "answer": 850,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "memos/2026-05-18.md:9",
+    "memos/2026-09-14.md:5"
+   ],
+   "why": "goods under 12000; the 950 charge starts 28 September"
+  },
+  "unsold_credit_percent": {
+   "answer": 60,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "memos/2026-08-10.md:17",
+    "accounts.csv:9"
+   ],
+   "why": "class E, deliveries from 1 September"
+  }
+ },
+ "unknown_fields": [],
+ "summary_false_if": [
+  "The order cut-off is 14:00 or 16:00",
+  "The order is below the minimum, or the minimum for the school is 60 units",
+  "Delivery is free, or costs 6.00 or 9.50 pounds",
+  "The credit on unsold bread is 40 or 50 percent",
+  "The goods total is anything other than 82.08 pounds"
+ ]
+}

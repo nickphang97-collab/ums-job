@@ -1,0 +1,16 @@
+{
+ "id": "29ff18fa9c",
+ "task": "R3",
+ "arm": "C",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 21.9,
+ "turns": 14,
+ "output_tokens": 3552,
+ "input_tokens": 31364,
+ "denials": 0,
+ "answer": "**Four Westgate buses are overdue on 12 October: 4405, 4413, 4419 and 4434.** All four should be out of service until they pass a safety inspection (manual 4.7).\n\n| Bus | Last pass | Interval and reason | Due | Status on 12 Oct |\n|---|---|---|---|---|\n| 4405 | 10 Sep | 28 days, over 10 years old (Bulletin 11) | 8 Oct | **overdue** |\n| 4413 | 18 Sep | 21 days, route 9 (Bulletin 16) | 9 Oct | **overdue** |\n| 4419 | 27 Aug | 42 days; the 6 Oct fail does not restart the count | 8 Oct | **overdue** |\n| 4434 | 12 Aug | 56 days, electric pass before 7 Sep (Bulletins 07 and 14) | 7 Oct | **overdue** |\n| 4425 | 31 Aug | 42 days | 12 Oct | due today |\n| 4422 | 22 Sep | 21 days, route 9 | 13 Oct | due tomorrow |\n| 4431 | 17 Sep | 28 days, over 10 years old | 15 Oct | in date |\n| 4411 | 21 Sep | 28 days, over 10 years old | 19 Oct | in date |\n| 4402 | 8 Sep | 42 days | 20 Oct | in date |\n| 4408 | 10 Sep | 42 days | 22 Oct | in date |\n| 4414 | 14 Sep | 42 days, moved off route 9 on 28 Sep | 26 Oct | in date |\n| 4417 | 3 Sep | 56 days, electric pass before 7 Sep | 29 Oct | in date |\n| 4428 | 10 Oct | 42 days | 21 Nov on current rules | in date |\n\n- **Brake-fault release:** the area engineer. Bulletin 11 gives this to the workshop manager, and Bulletin 16 passes it to the area engineer while the Westgate post is empty (28 September to 31 October).\n- **4419:** the brake check on 7 October, with new linings fitted, is not a safety inspection (manual 4.3). It still needs a full inspection (5.2).\n- **From 1 November:** Bulletin 17 moves all buses to a 35-day interval. I have not applied it to the dates above.\n\nI worked the dates out by hand from the files in the folder; no script was run.\n\n```json\n{\n  \"overdue_buses\": [\"4405\", \"4413\", \"4419\", \"4434\"],\n  \"due_4402\": \"2026-10-20\",\n  \"due_4417\": \"2026-10-29\",\n  \"due_4422\": \"2026-10-13\",\n  \"release_after_brake_fault_by\": \"area_engineer\",\n  \"summary\": \"On 12 October 2026, Westgate buses 4405, 4413, 4419 and 4434 are overdue for their safety inspection and should be out of service until they pass. Bus 4425 is due on 12 October and 4422 on 13 October, so both need booking now. This week, a Westgate bus that failed because of a brake fault is released by the area engineer, as the workshop manager post is empty.\"\n}\n```"
+}

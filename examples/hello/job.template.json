@@ -1,0 +1,23 @@
+{
+  "job": "hello",
+  "root": ".",
+  "plan": [
+    {
+      "id": "count",
+      "kind": "tool",
+      "cmd": "python3 count.py",
+      "inputs": ["tasks.txt", "count.py"],
+      "outputs": ["facts.json"],
+      "accept": "python3 -c \"import json, sys; f = json.load(open('facts.json')); sys.exit(0 if f['total'] > 0 else 'no tasks found')\""
+    },
+    {
+      "id": "summary",
+      "kind": "worker",
+      "deps": ["count"],
+      "brief": "brief.md",
+      "inputs": ["facts.json", "brief.md", "check_summary.py"],
+      "outputs": ["summary.txt"],
+      "accept": "python3 check_summary.py"
+    }
+  ]
+}

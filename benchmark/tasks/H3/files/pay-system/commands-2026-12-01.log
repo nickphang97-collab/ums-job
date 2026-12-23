@@ -1,0 +1,8 @@
+10:05 show state
+10:12 load C3
+10:13 load C6
+10:41 show centres
+11:30 show state
+11:44 make-payfile --period 12 --test
+11:44 test file written, not valid for the bank
+11:52 logout

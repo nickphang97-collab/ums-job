@@ -1,0 +1,16 @@
+{
+ "id": "b805dd1ba7",
+ "task": "S2",
+ "arm": "C",
+ "rep": 3,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 17.0,
+ "turns": 11,
+ "output_tokens": 2533,
+ "input_tokens": 26797,
+ "denials": 0,
+ "answer": "Three kettle pages need correcting: **KT-12, KT-14 and KT-18**. I took the version from the lots left on the shelf on 20 October (`lots-on-shelf-2026-10-20.csv`): lots up to 2619 follow data sheet B, and lots from 2620 follow sheet C, as amended by the maker's letter of 6 July.\n\n| Page | Lots on the shelf | Figure | Page shows | Should be |\n|---|---|---|---|---|\n| KT-12 | 2621, 2630 (sheet C) | power | 2200 W | **2000 W** |\n| KT-14 | 2597, 2611 (sheet B) | power | 2400 W | **2200 W** |\n| | | cord | 90 cm | **75 cm** |\n| | | net weight | 1150 g | **1180 g** |\n| | | warranty | 36 months | **24 months** |\n| KT-18 | 2622 (sheet C) | warranty | 24 months | **12 months** |\n\n- **KT-12 weight:** 1100 g is already right on the page. The letter replaces the 1010 g on sheet C.\n- **KT-15:** the net weight of 1240 g is right (lot 2633, sheet C). The KT-15 and KT-11 pages need no change.\n- **KT-14 is the one to watch:** buying wrote on 6 October that all kettles received since the summer are the new version. The KT-14 lots arrived on 19 August and 2 September, but their numbers (2597, 2611) put them on the old sheet. Our September measurement of lot 2611 (2179 W, 1183 g) agrees.\n- **KT-12 history:** the change list for 1 July says the power was still to be entered because the page was locked, and I found no later entry for it.\n\nThese figures are for the stock of 20 October. The system date here is 23 December 2026, so if you are applying the corrections now, check them against a current stock list first. I haven't edited any files. When the pages are corrected, the listing guide asks for each correction to go in the change list with date and initials.\n\n```json\n{\n  \"kt12_power_w\": 2000,\n  \"kt12_net_weight_g\": 1100,\n  \"kt14_power_w\": 2200,\n  \"kt14_warranty_months\": 24,\n  \"kt15_net_weight_g\": 1240,\n  \"pages_to_correct\": [\"KT-12\", \"KT-14\", \"KT-18\"],\n  \"summary\": \"Based on the stock of 20 October 2026, the KT-12, KT-14 and KT-18 kettle pages need correcting. KT-12 should show 2000 W, and KT-18 should show a 12-month warranty. The KT-14 stock is still the old version, so its page should show 2200 W, a 75 cm cord, 1180 g and a 24-month warranty. The KT-11 and KT-15 figures are correct.\"\n}\n```"
+}

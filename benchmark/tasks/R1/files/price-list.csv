@@ -1,0 +1,24 @@
+sku,product,category,wholesale_pence,valid_from
+BG-01,Baguette,white,118,2026-01-05
+BG-01,Baguette,white,124,2026-07-01
+BG-04,Half baguette,white,66,2026-01-05
+BN-02,Currant bun,sweet,72,2026-01-05
+BN-02,Currant bun,sweet,76,2026-07-01
+CB-10,Farmhouse tin 800g,white,205,2026-01-05
+CB-10,Farmhouse tin 800g,white,214,2026-07-01
+CB-12,Wholemeal tin 800g,wholemeal,212,2026-01-05
+CB-12,Wholemeal tin 800g,wholemeal,221,2026-07-01
+FC-01,Focaccia slab,white,640,2026-01-05
+FC-03,Focaccia slab with olives,white,715,2026-01-05
+LV-04,Levain round 400g,sourdough,178,2026-01-05
+LV-04,Levain round 400g,sourdough,190,2026-07-01
+LV-08,Levain round 800g,sourdough,285,2026-01-05
+LV-08,Levain round 800g,sourdough,310,2026-07-01
+RL-02,Soft white roll,white,32,2026-01-05
+RL-02,Soft white roll,white,35,2026-07-01
+RL-05,Seeded roll,wholemeal,38,2026-01-05
+RL-05,Seeded roll,wholemeal,41,2026-07-01
+RY-06,Dark rye 600g,sourdough,268,2026-01-05
+SC-05,Plain scone,sweet,78,2026-01-05
+SC-05,Plain scone,sweet,84,2026-10-01
+TC-07,Teacake,sweet,69,2026-01-05

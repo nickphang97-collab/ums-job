@@ -1,0 +1,19 @@
+2026-11-24 08:40 login ok
+2026-11-24 08:42 part 1 sent: r3 r5 r8
+2026-11-24 08:43 part 1 taken
+2026-11-24 08:44 part 2 sent: r11 r12 r14
+2026-11-24 08:45 part 2 taken
+2026-11-24 08:46 part 3 sent: r15 r21 r24
+2026-11-24 08:47 part 3 turned away: r15-v31.txt line 1210, time goes backwards
+2026-11-24 08:48 part 4 sent: r27 r30 r33
+2026-11-24 08:49 part 4 taken
+2026-11-24 08:50 logout
+2026-11-24 11:20 login ok
+2026-11-24 11:22 single file sent: r21-v31.txt
+2026-11-24 11:22 taken
+2026-11-24 11:24 single file sent: r24-v31.txt
+2026-11-24 11:24 taken
+2026-11-24 11:26 single file sent: r15-v30.txt
+2026-11-24 11:26 taken
+2026-11-24 11:27 all parts and files done, nothing waiting
+2026-11-24 11:28 logout

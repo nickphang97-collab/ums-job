@@ -1,0 +1,16 @@
+{
+ "id": "e8a6233f25",
+ "task": "R1",
+ "arm": "A",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 15.1,
+ "turns": 13,
+ "output_tokens": 2317,
+ "input_tokens": 25989,
+ "denials": 0,
+ "answer": "**Fern Lane School (A-147, class E, zone C), draft D-882 for Thursday 17 September 2026**\n\n| Line | Units | Price each | Total |\n|---|---|---|---|\n| Levain round 800g | 14 | 310p | 4,340p |\n| Soft white roll | 24 | 35p | 840p |\n| Focaccia slab | 4 | 640p | 2,560p |\n| Plain scone | 6 | 78p | 468p |\n| **Goods** | **48** | | **8,208p (£82.08)** |\n\n- **Final order:** by **11:00 on Wednesday 16 September**. The levain is sourdough, so the earlier oven-refit time applies to the whole order (10 August memo).\n- **Minimum:** **36 units**. Schools are left out of the 60-unit minimum for zones C and D (18 May memo). The draft has 48.\n- **Delivery:** **850p (£8.50)**, because the goods are under £120. The rise to 950p starts on 28 September.\n- **Unsold bread and rolls:** **60%** of the price paid, shown on the next invoice. They hand it back on the next delivery. Cakes and filled goods can't be returned.\n\n**Check the date before you ring:** my clock says 23 December 2026, so 17 September would be past. The figures above are as they stood for that delivery. The delivered-orders file stops at 11 September, so it doesn't show whether this order went out. If they mean a new delivery, the figures need working out again for that date.\n\n```json\n{\n  \"goods_total_pence\": 8208,\n  \"order_cutoff_time\": \"11:00\",\n  \"minimum_units\": 36,\n  \"delivery_charge_pence\": 850,\n  \"unsold_credit_percent\": 60,\n  \"summary\": \"Fern Lane School's draft order for Thursday 17 September 2026 is 48 units, with goods of £82.08 and delivery of £8.50. The final order is needed by 11:00 on Wednesday 16 September because it includes sourdough. Their minimum is 36 units. Unsold bread and rolls handed back on the next delivery are credited at 60% of the price paid.\"\n}\n```"
+}

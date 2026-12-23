@@ -1,0 +1,10 @@
+I am taking over the photo batch of 24 November from a colleague who has moved to another team. Before I tell the shop team anything: how many of the 48 photos are really good by our runbook, which ones do I have to run again, for which ones do I need a new original from the photographer, and how far did the publishing get?
+
+Fields to fill:
+- good_photos: integer
+- run_again: sorted list of photo numbers
+- new_original_needed: sorted list of photo numbers
+- publish_state: one of not_started, plan_only, partly_live, fully_live
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: good_photos, run_again, new_original_needed, publish_state, summary. Use the string "unknown" for any value you cannot establish.

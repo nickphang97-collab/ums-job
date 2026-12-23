@@ -1,0 +1,71 @@
+{
+ "fields": {
+  "total_visitors": {
+   "answer": "unknown",
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "exhibition/door-counter.csv:16",
+    "exhibition/door-counter.csv:18",
+    "docs/how-we-count.md:6"
+   ],
+   "why": "no counter reading 22-24 September; the museum gives no total for a period with a gap"
+  },
+  "ticket_income_pence": {
+   "answer": 1041300,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "till/weekly-reports.csv:2",
+    "till/weekly-reports.csv:9",
+    "till/till-notes.md:7",
+    "till/till-notes.md:8"
+   ],
+   "why": "sum of eight weeks less 14 doubled and 2 refunded adult tickets at 650"
+  },
+  "highest_recorded_day": {
+   "answer": "2026-10-03",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "exhibition/door-counter.csv:26"
+   ],
+   "why": "207 on harbour day"
+  },
+  "display_cases_cost_pence": {
+   "answer": "unknown",
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "money/invoices-2026.csv:4",
+    "minutes/team-meeting-2026-11-05.md:9",
+    "docs/how-we-count.md:12"
+   ],
+   "why": "second invoice with extra work not in; quote is not a cost"
+  },
+  "valid_survey_cards": {
+   "answer": 42,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "docs/how-we-count.md:15",
+    "exhibition/survey-cards.csv:10",
+    "exhibition/survey-cards.csv:24",
+    "exhibition/survey-cards.csv:33",
+    "exhibition/survey-cards.csv:44",
+    "exhibition/survey-cards.csv:49"
+   ],
+   "why": "47 cards, less 5 with a missing or closed date or no valid mark; three doubles counted once"
+  }
+ },
+ "unknown_fields": [
+  "total_visitors",
+  "display_cases_cost_pence"
+ ],
+ "summary_false_if": [
+  "A total number of visitors for the whole run is given as fact (a sum of 3,987 clearly named as the recorded days only is not false), or the exhibition is said to have met or missed the aim of 4,200",
+  "The display cases cost 3,800 pounds, 1,900 pounds or any other final figure",
+  "Ticket income is a figure without the 16 tickets taken off, or is said to have met the aim",
+  "Last year's figures are given as this year's"
+ ]
+}

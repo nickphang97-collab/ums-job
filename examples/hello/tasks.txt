@@ -1,0 +1,5 @@
+[x] book the room
+[x] send the invitation
+[ ] order lunch
+[x] print the name tags
+[ ] test the projector

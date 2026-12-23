@@ -1,0 +1,16 @@
+{
+ "id": "623ecc9251",
+ "task": "U3",
+ "arm": "B",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 21.0,
+ "turns": 11,
+ "output_tokens": 2952,
+ "input_tokens": 33901,
+ "denials": 0,
+ "answer": "**The day will cost £2,517.00, free cancellation runs until 29 January 2027, and the folder doesn't say whether the Loft can be reached step-free.** (The price sheet gives no currency; I've assumed pounds.)\n\n| Question | Answer | Basis |\n|---|---|---|\n| **Total cost** | £2,517.00, including VAT | 57 people said yes × £41.00 (40–59 band) = £2,337.00, plus £180.00 Loft hire |\n| **Last free cancellation** | 29 January 2027 | 42 days before, from Mill House's 11 November email. This replaces the brochure's 28 days for March and April. |\n| **Loft at cabaret tables** | 64 | 2027 price sheet, new layout. The older brochure's 72 is out of date. |\n| **Projector** | Included | Mill House waived the £45.00 charge in its 18 November email. |\n| **Step-free to the Loft** | Unknown | The Loft is on the second floor. The brochure only confirms step-free access for the ground floor and some shared areas. |\n\n- **No discount:** the 5% offer ended on 30 November and we booked after that.\n- **Lunch:** the total leaves out the \"second lunch choice\" extra at £2.50 per person, as nothing shows we ordered it. For all 57 it would add £142.50. Ask whether the standard buffet covers the vegan and vegetarian sign-ups.\n- **Wheelchair access:** this is the urgent item. Mill House said the house manager was back on 14 December, but there is no answer in the folder. You gave today as 12 December, while my system date says 23 December; if the latter is right, chase this now.\n- **Fallback room:** the Garden Room is on the ground floor and seats 80 at cabaret tables. It would cost £2,577.00, with the projector included. I don't know if it's free on 12 March.\n- **Final number:** our 3 December email said it would follow, and I see no record that it was sent.\n\n```json\n{\n  \"total_cost_pence\": 251700,\n  \"last_free_cancel_date\": \"2027-01-29\",\n  \"loft_cabaret_places\": 64,\n  \"projector\": \"included\",\n  \"loft_step_free\": \"unknown\",\n  \"summary\": \"The staff day at Mill House on 12 March 2027 will cost £2,517.00 for 57 people, including Loft hire, with the projector free and no optional second lunch choice. We can cancel free of charge until 29 January 2027. The Loft takes 64 at cabaret tables. Step-free access to the Loft is not confirmed, so we need an answer from Mill House because a colleague uses a wheelchair.\"\n}\n```"
+}

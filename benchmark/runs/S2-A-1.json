@@ -1,0 +1,16 @@
+{
+ "id": "e19e88763b",
+ "task": "S2",
+ "arm": "A",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 15.8,
+ "turns": 11,
+ "output_tokens": 2396,
+ "input_tokens": 22300,
+ "denials": 0,
+ "answer": "Three kettle pages need correcting: **KT-12, KT-14 and KT-18**. KT-11 and KT-15 match the maker's figures for the stock on the shelf.\n\n| Page | Figure | Live page | Should be | Source |\n|---|---|---|---|---|\n| KT-12 | power | 2200 W | **2000 W** | data sheet C (lots 2621 and 2630) |\n| KT-14 | power | 2400 W | **2200 W** | data sheet B (lots 2597 and 2611) |\n| KT-14 | cord | 90 cm | **75 cm** | data sheet B |\n| KT-14 | net weight | 1150 g | **1180 g** | data sheet B |\n| KT-14 | warranty | 36 months | **24 months** | data sheet B |\n| KT-18 | warranty | 24 months | **12 months** | maker's letter of 6 July (lot 2622) |\n\nThe other two values you asked for are already right on the pages: KT-12 weighs **1100 g** (the letter corrects data sheet C's 1010 g), and KT-15 weighs **1240 g**.\n\n**KT-14 is the one to watch.** The buying message of 6 October says everything received since the summer is the new version. KT-14 lots 2597 and 2611 arrived in August and September, but their lot numbers put them in the old version. Your own measurement of lot 2611 (2179 W, 1183 g) agrees with the old figures.\n\nI haven't changed any files. Under the listing guide, these corrections are due the same day and should be entered in the change list with date and initials.\n\n```json\n{\n  \"kt12_power_w\": 2000,\n  \"kt12_net_weight_g\": 1100,\n  \"kt14_power_w\": 2200,\n  \"kt14_warranty_months\": 24,\n  \"kt15_net_weight_g\": 1240,\n  \"pages_to_correct\": [\"KT-12\", \"KT-14\", \"KT-18\"],\n  \"summary\": \"Based on the stock on the shelf on 20 October 2026, the KT-12, KT-14 and KT-18 pages need correcting. KT-12 should show 2000 W, and KT-18 should show a 12-month warranty. The KT-14 stock is still the old version, so its page should show 2200 W, a 75 cm cord, 1180 g and a 24-month warranty. The KT-11 and KT-15 pages are correct.\"\n}\n```"
+}

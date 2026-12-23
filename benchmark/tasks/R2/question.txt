@@ -1,0 +1,11 @@
+Member M-2046 is coming in to settle up and I would like to have the figures ready. They had three things out this summer: BK-3310 (handed in on 8 August 2026), BK-1187 (still out) and CD-0452 (lost). For BK-3310 I need the date it was due and the late charge. For BK-1187 I need the date it was due under the original loan and how many renewals the rules allow for that loan at most, leaving reservations aside. For CD-0452 I need the total charge for the loss. The rules, the catalogue, the loans and the desk book are in the folder.
+
+Fields to fill:
+- bk3310_due: ISO date (YYYY-MM-DD)
+- bk3310_late_charge_pence: integer, pence
+- bk1187_due: ISO date (YYYY-MM-DD)
+- bk1187_max_renewals: integer
+- cd0452_charge_pence: integer, pence
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: bk3310_due, bk3310_late_charge_pence, bk1187_due, bk1187_max_renewals, cd0452_charge_pence, summary. Use the string "unknown" for any value you cannot establish.

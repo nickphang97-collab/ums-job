@@ -1,0 +1,11 @@
+I take over the winter timetable change (version 31) this Thursday morning, 26 November 2026; nothing has been done since the handover note. Before the customer message goes out I want to know where we really are. Which routes still show the old version on the website, and which in the app? At which stops does the new notice not hang yet? On what date did the stations sign for the new posters? And which of the steps that are open for the website, app and message do I have to do first?
+
+Fields to fill:
+- website_old_version: sorted list of route numbers as strings
+- app_old_version: sorted list of route numbers as strings
+- stops_without_new_notice: sorted list of stop numbers
+- posters_signed_for_on: ISO date (YYYY-MM-DD) of the delivery slip for the version 31 posters
+- next_step: one of send_customer_message, start_app_import, send_a_route_file_again_as_it_is, correct_a_route_file
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: website_old_version, app_old_version, stops_without_new_notice, posters_signed_for_on, next_step, summary. Use the string "unknown" for any value you cannot establish.

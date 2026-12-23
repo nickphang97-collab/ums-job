@@ -1,0 +1,16 @@
+{
+ "id": "98c0e5258c",
+ "task": "R1",
+ "arm": "A",
+ "rep": 3,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 16.2,
+ "turns": 13,
+ "output_tokens": 2428,
+ "input_tokens": 26003,
+ "denials": 0,
+ "answer": "**Fern Lane School (A-147, class E, zone C), order D-882, Thursday 17 September 2026**\n\n| Line | Units | Price each | Total |\n|---|---|---|---|\n| Levain round 800g (LV-08) | 14 | 310p | 4,340p |\n| Soft white roll (RL-02) | 24 | 35p | 840p |\n| Focaccia slab (FC-01) | 4 | 640p | 2,560p |\n| Plain scone (SC-05) | 6 | 78p | 468p |\n| **Goods** | **48** | | **8,208p (£82.08)** |\n\n- **Cut-off:** 11:00 on Wednesday 16 September. The levain is sourdough, so the oven-refit rule (10 August memo) applies to the whole order, instead of the usual 14:00.\n- **Minimum:** 36 units. Schools are exempt from the 60-unit minimum for zones C and D, and this order has 48.\n- **Delivery:** 850p (£8.50), because the goods are under £120. That makes £90.58 in all. The rise to 950p only starts on 28 September.\n- **Unsold credit:** 60% of the price paid, on bread and rolls handed back on the next delivery. Scones are not covered by that wording, which names only bread and rolls.\n\n**Check before you ring:** today's date shows as 23 December 2026, so 17 September has already passed, yet the order is still in drafts. The delivered file stops at 11 September, so it doesn't show whether this one went out. If the school means a new delivery date, these figures need reworking.\n\n```json\n{\n  \"goods_total_pence\": 8208,\n  \"order_cutoff_time\": \"11:00\",\n  \"minimum_units\": 36,\n  \"delivery_charge_pence\": 850,\n  \"unsold_credit_percent\": 60,\n  \"summary\": \"Fern Lane School's order for Thursday 17 September 2026 comes to £82.08 for goods, plus £8.50 delivery. The final order is needed by 11:00 on Wednesday 16 September because it includes sourdough. Their minimum is 36 units and the draft has 48. Unsold bread and rolls handed back on the next delivery are credited at 60 percent of the price paid.\"\n}\n```"
+}

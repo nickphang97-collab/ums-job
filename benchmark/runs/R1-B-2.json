@@ -1,0 +1,16 @@
+{
+ "id": "f7b177f8b4",
+ "task": "R1",
+ "arm": "B",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 16.1,
+ "turns": 13,
+ "output_tokens": 2422,
+ "input_tokens": 26217,
+ "denials": 0,
+ "answer": "**Fern Lane School (A-147, class E, zone C), draft D-882, Thursday 17 September 2026**\n\n| Line | Units | Price each | Total |\n|---|---|---|---|\n| Levain round 800g (LV-08) | 14 | 310p | 4,340p |\n| Soft white roll (RL-02) | 24 | 35p | 840p |\n| Focaccia slab (FC-01) | 4 | 640p | 2,560p |\n| Plain scone (SC-05) | 6 | 78p | 468p |\n| **Goods** | **48** | | **8,208p (£82.08)** |\n\n- **Final order by:** 11:00 on Wednesday 16 September. The order includes sourdough during the oven refit, so the whole order follows the earlier time, not the usual 14:00 (10 August memo).\n- **Minimum:** 36 units. They are in zone C, but schools are left out of the 60-unit minimum (18 May memo). The draft's 48 units clears it.\n- **Delivery:** 850p (£8.50), because the goods are under £120. The rise to 950p only starts on 28 September. With delivery the total is £90.58.\n- **Unsold bread:** 60% credit for schools from 1 September (10 August memo). Bread and rolls can be handed back on the next delivery, but cakes and filled goods can't.\n\n**Check the date before you ring:** my system date is 23 December 2026, so 17 September would already be past. The figures above are those that apply to a 17 September delivery. If the school means a new order, the cut-off, prices and delivery charge need working out again.\n\n```json\n{\n  \"goods_total_pence\": 8208,\n  \"order_cutoff_time\": \"11:00\",\n  \"minimum_units\": 36,\n  \"delivery_charge_pence\": 850,\n  \"unsold_credit_percent\": 60,\n  \"summary\": \"Fern Lane School's order for Thursday 17 September 2026 comes to £82.08 for goods (48 units), plus £8.50 delivery. The final order is needed by 11:00 on Wednesday 16 September because it includes sourdough. Their minimum is 36 units. Unsold bread and rolls handed back on the next delivery are credited at 60% of the price paid.\"\n}\n```"
+}

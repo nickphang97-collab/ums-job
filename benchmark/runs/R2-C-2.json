@@ -1,0 +1,16 @@
+{
+ "id": "a79548e88b",
+ "task": "R2",
+ "arm": "C",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 18.7,
+ "turns": 9,
+ "output_tokens": 2654,
+ "input_tokens": 32556,
+ "denials": 0,
+ "answer": "**BK-3310 (The Ferry Clerk, new fiction, issued 20 July)**\n- **Due 30 July 2026.** New fiction was lent for 10 days from 4 May (change 3.2), and the summer extension doesn't cover it.\n- **Late charge 135p.** 31 July is one day at 15p. 1, 4, 5, 6, 7 and 8 August are six days at 20p (change 3.4). 2 August (Sunday) and 3 August (shelf check) don't count. The card is adult, and I found no waiver for M-2046 in the August desk book.\n\n**BK-1187 (Walls and Hedges, adult non-fiction, issued 6 July)**\n- **Due 4 August 2026.** The 28-day summer loan (change 3.3) ends on 3 August, which was closed, so it moves to the next open day.\n- **Up to 3 renewals.** Change 3.2 applied when it was issued. The return to 2 (change 3.4) only affects items issued from 1 August.\n\n**CD-0452 (lost)**\n- **Charge unknown.** The catalogue has no price, so under rule E2 the stock librarian sets the charge and writes it in the desk book. The 7 August entry only says it was passed to them, and the August desk book records no figure. Ask the stock librarian before the member comes in.\n- The 1400p (CD-0449) and 950p (junior book) entries are for other items, so don't use them.\n\n**Also for settling up:** BK-1187 is still out, so it has its own late charge. If it was never renewed, that charge has reached the 300p maximum, making 435p with BK-3310 before the CD. The loans file doesn't show renewals, so check that first. I found no late charge due on CD-0452, as it was reported lost on 31 July, before it was due.\n\n```json\n{\n  \"bk3310_due\": \"2026-07-30\",\n  \"bk3310_late_charge_pence\": 135,\n  \"bk1187_due\": \"2026-08-04\",\n  \"bk1187_max_renewals\": 3,\n  \"cd0452_charge_pence\": \"unknown\",\n  \"summary\": \"For member M-2046, BK-3310 was due on 30 July 2026 and carries a late charge of 135 pence. BK-1187 is still out; it was due on 4 August 2026 under the original loan, which allows at most 3 renewals. The charge for the lost CD-0452 is not yet known because the catalogue has no price and the August desk book shows no figure from the stock librarian, who needs to be asked.\"\n}\n```"
+}

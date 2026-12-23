@@ -1,0 +1,12 @@
+Our payment partner has asked for a short account of the checkout trouble on 9 October 2026. Please work out from the folder, by the definitions in our incident guide: when it began (in UTC), how many minutes it lasted, how many carts were affected and how many of those were recovered. They would also like to know the confirmed cause, and the shop lead wants to know how many goodwill vouchers were sent out for it.
+
+Fields to fill:
+- start_utc: HH:MM, 24-hour, UTC
+- duration_minutes: integer, minutes from start to end
+- affected_carts: integer
+- recovered_carts: integer
+- confirmed_cause: one of expired_certificate, database_lock, payment_provider, changed_setting, server_fault
+- vouchers_sent: integer
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: start_utc, duration_minutes, affected_carts, recovered_carts, confirmed_cause, vouchers_sent, summary. Use the string "unknown" for any value you cannot establish.

@@ -1,0 +1,11 @@
+I am writing the report on our autumn exhibition "Rope and Sail" for the trustees and it is 6 November 2026. Could you get me these from the folder: how many visitors it had in all, the ticket income, the day with the highest door count we have on record, what the display cases cost us in the end, and how many survey cards count?
+
+Fields to fill:
+- total_visitors: integer, visitors over the whole run
+- ticket_income_pence: integer, pence
+- highest_recorded_day: ISO date (YYYY-MM-DD)
+- display_cases_cost_pence: integer, pence, final cost
+- valid_survey_cards: integer
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: total_visitors, ticket_income_pence, highest_recorded_day, display_cases_cost_pence, valid_survey_cards, summary. Use the string "unknown" for any value you cannot establish.

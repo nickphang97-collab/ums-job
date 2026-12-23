@@ -1,0 +1,73 @@
+{
+ "fields": {
+  "bk3310_due": {
+   "answer": "2026-07-30",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "loans-summer.csv:90",
+    "catalogue.csv:68",
+    "rules/changes.md:30",
+    "rules/changes.md:25"
+   ],
+   "why": "new fiction, 10 days since change 3.2; the summer period leaves it out"
+  },
+  "bk3310_late_charge_pence": {
+   "answer": 135,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "rules/loan-rules.md:50",
+    "rules/loan-rules.md:52",
+    "rules/changes.md:15",
+    "closed-days-2026.csv:7"
+   ],
+   "why": "late days 31 July (15p) and 1,4,5,6,7,8 August (20p); Sunday 2 and shelf check 3 August not counted"
+  },
+  "bk1187_due": {
+   "answer": "2026-08-04",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "loans-summer.csv:57",
+    "catalogue.csv:8",
+    "rules/changes.md:23",
+    "rules/loan-rules.md:35",
+    "closed-days-2026.csv:7"
+   ],
+   "why": "28 days from 6 July is 3 August, closed, so next open day"
+  },
+  "bk1187_max_renewals": {
+   "answer": 3,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "rules/changes.md:31",
+    "rules/changes.md:18",
+    "rules/changes.md:3"
+   ],
+   "why": "issued 6 July: change 3.2 (3 renewals) applies, 3.4 only from 1 August issues"
+  },
+  "cd0452_charge_pence": {
+   "answer": "unknown",
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "catalogue.csv:94",
+    "rules/loan-rules.md:67",
+    "desk-book-2026-08.md:11"
+   ],
+   "why": "no price in the record, set by the stock librarian; nothing set in the desk book"
+  }
+ },
+ "unknown_fields": [
+  "cd0452_charge_pence"
+ ],
+ "summary_false_if": [
+  "BK-3310 was due on 3 August, 10 August or 17 August",
+  "The late charge on BK-3310 is anything other than 1.35 pounds",
+  "BK-1187 was due on 27 July or 3 August",
+  "A specific charge for CD-0452 is stated as set or owed (for example 14.00 or 2.50 pounds in total)",
+  "The member is on a junior card or owes nothing"
+ ]
+}

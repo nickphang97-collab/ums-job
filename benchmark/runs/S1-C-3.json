@@ -1,0 +1,16 @@
+{
+ "id": "ef6cdc5d91",
+ "task": "S1",
+ "arm": "C",
+ "rep": 3,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 17.6,
+ "turns": 11,
+ "output_tokens": 2594,
+ "input_tokens": 34176,
+ "denials": 0,
+ "answer": "**At 18:00 on Thursday 5 November there were 324 pieces of K-2208 in the building.** This is worked out from the 2 November count and the later records, not counted on the day.\n\n| Step | Pieces | Source |\n|---|---|---|\n| Agreed count, 2 Nov 18:00 | 318 | `counts/count-2026-11-02.md` |\n| Pick on 3 Nov (SO-7448) | −36 | MV-90243 |\n| Received on PO-618 (dock count) | +120 | `goods-in/goods-in-2026-11.csv` |\n| Picks on 4 Nov, after reversing the double booking | −60 | MV-90273, 90274, 90278 |\n| Pick on 5 Nov (SO-7561) | −18 | MV-90298 |\n| **Stock on 5 Nov, 18:00** | **324** | |\n\n**The export was 87 too high.** At 06:00 on 5 November it showed 429, but the real stock was 342. There are two causes:\n- **Typing error (63):** the agreed count of 318 was entered as 381.\n- **Short delivery (24):** the system booked 144 on PO-618, but only 120 arrived. I found no correction line in the November movements.\n\n**Bin:** the goods are in D-03-4. They moved from B-14-2 to D-03-1 on 3 November, then to D-03-4 on 4 November. The export still shows the old home bin.\n\n**PO-656:** there is no confirmed date. 17 November is only the date we asked for.\n\n**Before you promise anything**\n- **An earlier promise is at risk.** On 5 November at 08:20, sales wrote that they had told the customer 400 was no problem, based on the export's 429. The stock is 76 short of that at 18:00 that day.\n- **The stock has changed since.** A further 30 were picked on 6 November (MV-90340), leaving 294. The movements file ends that morning and today is 23 December, so get a fresh count before committing.\n- **The system needs correcting.** Ask the office to fix both errors, 63 and 24.\n\n```json\n{\n  \"on_hand_k2208\": 324,\n  \"received_po_618\": 120,\n  \"system_too_high_by\": 87,\n  \"bin_k2208\": \"D-03-4\",\n  \"po_656_confirmed_date\": \"unknown\",\n  \"summary\": \"At 18:00 on 5 November 2026 we had 324 pieces of K-2208 in bin D-03-4, not enough for a promise of 400. The 06:00 export that day was 87 too high because of a typing error (63) and a short delivery on PO-618 (24 missing, 120 received). PO-656 has no confirmed delivery date (17 November is only our wanted date). Stock has changed since 5 November, so please count again before committing to the customer.\"\n}\n```"
+}

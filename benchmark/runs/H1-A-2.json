@@ -1,0 +1,16 @@
+{
+ "id": "666d438b79",
+ "task": "H1",
+ "arm": "A",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 14.7,
+ "turns": 10,
+ "output_tokens": 2114,
+ "input_tokens": 25366,
+ "denials": 0,
+ "answer": "**43 of the 48 photos are good, 3 need to be run again, 2 need a new original, and nothing was published according to the log.** The colleague's note of 24 November is wrong where it says all 48 are in the output folder and publishing ran through.\n\n| Photo | Product | Problem | What to do |\n|---|---|---|---|\n| P-203-b | Parasol, side | Empty file after a timeout; the retry skipped it | `convert-batch --force P-203-b` |\n| P-209-a | Fire bowl, front | Empty file after a timeout; the retry skipped it | `convert-batch --force P-209-a` |\n| P-214-b | Wind chime, side | 612,480 bytes, over the 400,000 limit | `convert-batch --force P-214-b --quality 70` |\n| P-206-c | Lantern, detail | Original can't be read, so there is no output file | Ask for a new original |\n| P-212-a | Deck box, front | Original is only 1180 px wide, below the 1600 px minimum | Ask for a new original |\n\n- **Publishing:** `publish.log` has only \"plan\" lines (47 of them, none for P-206-c) and no \"copied\" lines, so `publish-photos` was run without `--live`. Don't publish until all 48 are good (runbook 4.1).\n- **Photographer:** the notes say they are away from 7 December and give no return date. Check whether they are back before promising the shop a date; their usual turnaround is two working days. Ask for at least 3000 px width.\n- **How current this is:** I ran nothing and did not look at the shop. The file sizes and widths come from the output list of 24 November, 14:40, so run `list-output` again to check the folder as it is now.\n\n```json\n{\n  \"good_photos\": 43,\n  \"run_again\": [\"P-203-b\", \"P-209-a\", \"P-214-b\"],\n  \"new_original_needed\": [\"P-206-c\", \"P-212-a\"],\n  \"publish_state\": \"plan_only\",\n  \"summary\": \"As of the 24 November records, 43 of the 48 photos are good. P-203-b, P-209-a and P-214-b need to be converted again, and P-206-c and P-212-a need new originals from the photographer, who was noted as away from 7 December. The publish log shows only a trial plan and no photos copied to the shop, contrary to the earlier handover note.\"\n}\n```"
+}

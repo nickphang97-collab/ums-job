@@ -1,0 +1,16 @@
+{
+ "id": "75c6838a75",
+ "task": "U2",
+ "arm": "C",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 19.6,
+ "turns": 10,
+ "output_tokens": 2874,
+ "input_tokens": 32612,
+ "denials": 0,
+ "answer": "The cause and the voucher count can't be established from this folder, so both are \"unknown\". The other figures come from the monitor log and payment file, using the definitions in `docs/incident-guide.md`.\n\n| Item | Value | Basis |\n|---|---|---|\n| Start | 17:42 UTC | First \"down\", 18:42 shop time |\n| End | 18:36 UTC | \"up\" at 19:36 shop time with no later \"down\". The \"up\" spell at 18:54–18:57 was too short to end the incident. |\n| Duration | 114 minutes | 17:42 to 18:36 |\n| Affected carts | 23 | PC-5253 to PC-5275, each with at least one \"error\" in that window |\n| Recovered carts | 13 | A \"paid\" attempt later that day |\n| Not recovered | 10 | PC-5255, 5258, 5259, 5261, 5264, 5266, 5267, 5269, 5272, 5274 |\n\nI counted the carts by hand from `payments/attempts-2026-10-09.csv`. PC-5252 had an error at 17:20 UTC, before the start, so it isn't counted.\n\n**Cause: not confirmed.** `incidents/2026-10-09-checkout.md` still says \"cause open\":\n- **Database lock:** a theory that a test on 12 October did not reproduce.\n- **Payment provider:** slow answers that evening; the record shows no reply yet to the request for logs.\n- **Changed setting:** a time-limit setting changed on 8 October was put back \"just in case\".\n- **Certificate:** the record says it is valid until March. The expired certificate was the cause of the 17 August incident, not this one.\n\n**Vouchers sent: unknown.** `goodwill/mailing-log-export.csv` was exported on 13 October at 18:00, before the send planned for 14 October at 10:00. The plan shows the list was loaded at 09:30, but not that anything went out. It also mentions three odd-looking addresses, so don't assume all 10 were sent. An export of the mailing log taken after the send would settle it.\n\nIf your payment partner is also the payment provider in the incident record, this is a good moment to ask again for their logs.\n\n```json\n{\n  \"start_utc\": \"17:42\",\n  \"duration_minutes\": 114,\n  \"affected_carts\": 23,\n  \"recovered_carts\": 13,\n  \"confirmed_cause\": \"unknown\",\n  \"vouchers_sent\": \"unknown\",\n  \"summary\": \"On 9 October 2026, checkout trouble began at 17:42 UTC and lasted 114 minutes, until 18:36 UTC, with a brief recovery partway through. Payment errors affected 23 carts, of which 13 were paid later the same day. The cause has not yet been confirmed.\"\n}\n```"
+}

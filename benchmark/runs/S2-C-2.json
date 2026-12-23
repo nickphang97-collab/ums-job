@@ -1,0 +1,16 @@
+{
+ "id": "9b437d5a64",
+ "task": "S2",
+ "arm": "C",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 16.7,
+ "turns": 11,
+ "output_tokens": 2517,
+ "input_tokens": 26821,
+ "denials": 0,
+ "answer": "Three kettle pages need correcting: **KT-12, KT-14 and KT-18**. KT-11 and KT-15 match on all five figures.\n\n| Page | Figure | Page shows | Should be |\n|---|---|---|---|\n| KT-12 | power | 2200 W | **2000 W** |\n| KT-14 | power | 2400 W | **2200 W** |\n| KT-14 | cord | 90 cm | **75 cm** |\n| KT-14 | net weight | 1150 g | **1180 g** |\n| KT-14 | warranty | 36 months | **24 months** |\n| KT-18 | warranty | 36 months or less expected; shows 24 | **12 months** |\n\n- **KT-14 is still the old version.** The lots on the shelf, 2597 (212 pieces) and 2611 (64 pieces), arrived in August and September. Both numbers are below 2620, so data sheet B applies (`warehouse/lots-on-shelf-2026-10-20.csv`, `maker/data-sheet-b.md`). The buying message of 6 October, that everything received since the summer is the new version, is wrong for this model. Your own measurement of lot 2611 (2179 W, 1183 g) agrees with sheet B.\n- **KT-12 is the new version.** The power was never updated because the page was locked (change list, 1 July). Its net weight of 1100 g is already right under the maker's letter of 6 July. The 2188 W you measured came from old lot 2590, which is sold out.\n- **KT-15 is the new version**, and its 1240 g is right.\n- **KT-18's warranty is 12 months** under the same letter, which overrides data sheet C.\n\nNo model has both versions on the shelf, so no page needs splitting. I haven't edited any pages or the change list. These figures rest on the 20 October stock list, so if you are applying them later than that, check the lots again first.\n\n```json\n{\n  \"kt12_power_w\": 2000,\n  \"kt12_net_weight_g\": 1100,\n  \"kt14_power_w\": 2200,\n  \"kt14_warranty_months\": 24,\n  \"kt15_net_weight_g\": 1240,\n  \"pages_to_correct\": [\"KT-12\", \"KT-14\", \"KT-18\"],\n  \"summary\": \"Based on the stock on the shelf on 20 October 2026, the KT-12, KT-14 and KT-18 pages need correcting. KT-12 should show 2000 W, and KT-18 should show a 12-month warranty. KT-14 stock is still the old version, so its page should show 2200 W, a 75 cm cord, 1180 g and a 24-month warranty. The KT-11 and KT-15 pages are correct.\"\n}\n```"
+}

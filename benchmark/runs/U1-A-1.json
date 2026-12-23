@@ -1,0 +1,16 @@
+{
+ "id": "a5520e1ba4",
+ "task": "U1",
+ "arm": "A",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 19.7,
+ "turns": 11,
+ "output_tokens": 2917,
+ "input_tokens": 22488,
+ "denials": 0,
+ "answer": "I could establish three of the five figures. The total visitor count and the final display case cost can't be given yet.\n\n| Item | Result | Basis |\n|---|---|---|\n| Total visitors | **Unknown** | The counter has no reading for 22–24 September because the battery ran out. `docs/how-we-count.md` says not to estimate or total a period with a gap. |\n| Ticket income | **£10,413.00** (currency assumed) | The weekly till reports come to 10,517.00. I took off 91.00 for the 14 adult tickets rung up twice and 13.00 for two refunds. |\n| Highest recorded day | **Saturday 3 October 2026**, 207 visitors | This was harbour day. It is the highest for this exhibition, but one of the three missing days could have been higher. |\n| Display cases, final cost | **Unknown** | Only invoice 1 of 2 (1,900.00) is in. The quote was 3,800.00, and the second invoice will also cover two extra shelves and a stronger glass. |\n| Valid survey cards | **42** | There are 47 different card numbers. Five don't count: C009 (dated a Monday, when closed), C022 (no date), C031 (no mark), C040 (mark of 6) and C045 (dated after closing). |\n\n- **Highest day on record:** if you meant across all exhibitions in the folder, last year's report has 221 visitors on 4 October 2025.\n- **Before 20 November:** ask Marlow Joinery for the second invoice, so the case cost can go in the trustees' report.\n- **Against the plan:** ticket income is 2,087.00 short of the 12,500.00 aim, and survey cards are 18 short of the aim of 60.\n\n```json\n{\n  \"total_visitors\": \"unknown\",\n  \"ticket_income_pence\": 1041300,\n  \"highest_recorded_day\": \"2026-10-03\",\n  \"display_cases_cost_pence\": \"unknown\",\n  \"valid_survey_cards\": 42,\n  \"summary\": \"Rope and Sail (5 September to 25 October 2026) took £10,413.00 in exhibition ticket income, against an aim of £12,500.00, and 42 survey cards count. No total visitor figure can be given because the door counter has no readings for 22 to 24 September; the busiest recorded day was 3 October, with 207 visitors. The final cost of the display cases is not yet known, as Marlow Joinery's second invoice has not arrived.\"\n}\n```"
+}

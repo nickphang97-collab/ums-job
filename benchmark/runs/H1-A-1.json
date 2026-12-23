@@ -1,0 +1,16 @@
+{
+ "id": "292a192769",
+ "task": "H1",
+ "arm": "A",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 14.6,
+ "turns": 10,
+ "output_tokens": 2095,
+ "input_tokens": 25388,
+ "denials": 0,
+ "answer": "**43 of the 48 photos are good, and none have been published.** The log from 14:52 contains only \"plan\" lines, which is a preview that changes nothing in the shop (runbook 4.2).\n\n| Photo | Problem | What to do |\n|---|---|---|\n| P-203-b | Empty file after a timeout; the retry skipped it | `convert-batch --force P-203-b` |\n| P-209-a | Empty file after a timeout; the retry skipped it | `convert-batch --force P-209-a` |\n| P-214-b | 612,480 bytes, over the 400,000 limit | `convert-batch --force P-214-b --quality 70` |\n| P-206-c | Original can't be read (failed both runs), so there is no output file | New original needed |\n| P-212-a | Original is only 1180 px wide, so the output is too | New original needed |\n\n**Don't pass on the old note.** `notes/summary-2026-11-24.md` says all 48 are in the output folder and publishing ran through. The output list has only 47 files, and nothing was copied to the shop.\n\n**Photographer:** the notes say they are away from 7 December and give no return date. Ask whether they're back before promising a date for P-206-c and P-212-a. Their usual turnaround is two working days.\n\n**Before publishing:** all 48 must be good (runbook 4.1). After the reruns, check the new files with `list-output`, then use `publish-photos --live` and look at three product pages.\n\nThese figures come from the logs and the output list of 24 November at 14:40. I haven't seen the image files or the shop itself, and I haven't run or changed anything.\n\n```json\n{\n  \"good_photos\": 43,\n  \"run_again\": [\"P-203-b\", \"P-209-a\", \"P-214-b\"],\n  \"new_original_needed\": [\"P-206-c\", \"P-212-a\"],\n  \"publish_state\": \"plan_only\",\n  \"summary\": \"As of the 24 November records, 43 of the 48 product photos are good. Three need to be converted again (P-203-b, P-209-a, P-214-b) and two need new originals from the photographer (P-206-c, P-212-a), who was noted as away from 7 December. Publishing was only previewed, so the logs show nothing copied to the shop, contrary to the earlier summary note.\"\n}\n```"
+}

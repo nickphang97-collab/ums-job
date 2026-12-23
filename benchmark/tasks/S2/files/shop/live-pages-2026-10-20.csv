@@ -1,0 +1,17 @@
+product,title,capacity_ml,power_w,cord_cm,net_weight_g,warranty_months,online
+KT-11,Brindle kettle 11,1000,1850,90,805,36,yes
+KT-12,Brindle kettle 12,1500,2200,90,1100,36,yes
+KT-14,Brindle kettle 14,1700,2400,90,1150,36,yes
+KT-15,Brindle kettle 15,1700,2400,90,1240,36,yes
+KT-18,Brindle kettle 18,900,1500,75,690,24,yes
+TS-02,Two-slice toaster,,850,90,1257,36,yes
+TS-04,Four-slice toaster,,850,100,3342,36,yes
+TS-05,Long-slot toaster,,1500,100,2868,24,yes
+GR-01,Table grill,,1500,100,4048,24,yes
+GR-03,Contact grill,,1200,80,3742,36,yes
+MX-07,Hand mixer,,1200,90,1505,24,yes
+MX-09,Stand mixer,,300,100,2096,36,yes
+SC-11,Kitchen scale,,1500,90,680,36,yes
+SC-12,Kitchen scale, flat,,1200,100,1855,24,yes
+WF-01,Waffle iron,,1200,80,2006,36,yes
+WF-02,Waffle iron, double,,1500,100,1114,36,yes

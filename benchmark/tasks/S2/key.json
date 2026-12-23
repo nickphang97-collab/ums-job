@@ -1,0 +1,86 @@
+{
+ "fields": {
+  "kt12_power_w": {
+   "answer": 2000,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "warehouse/lots-on-shelf-2026-10-20.csv:15",
+    "warehouse/lots-on-shelf-2026-10-20.csv:25",
+    "maker/data-sheet-c.md:8",
+    "maker/data-sheet-c.md:3"
+   ],
+   "why": "lots 2621 and 2630 fall under data sheet C"
+  },
+  "kt12_net_weight_g": {
+   "answer": 1100,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "maker/letter-2026-07-06.md:7",
+    "maker/data-sheet-c.md:8"
+   ],
+   "why": "data sheet C as corrected by the letter"
+  },
+  "kt14_power_w": {
+   "answer": 2200,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "warehouse/lots-on-shelf-2026-10-20.csv:23",
+    "warehouse/lots-on-shelf-2026-10-20.csv:24",
+    "maker/data-sheet-b.md:9",
+    "maker/data-sheet-b.md:3"
+   ],
+   "why": "only lots 2597 and 2611 on the shelf, so data sheet B"
+  },
+  "kt14_warranty_months": {
+   "answer": 24,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "warehouse/lots-on-shelf-2026-10-20.csv:23",
+    "maker/data-sheet-b.md:9"
+   ],
+   "why": "data sheet B"
+  },
+  "kt15_net_weight_g": {
+   "answer": 1240,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "warehouse/lots-on-shelf-2026-10-20.csv:27",
+    "warehouse/lots-on-shelf-2026-10-20.csv:5",
+    "maker/data-sheet-c.md:10"
+   ],
+   "why": "only lot 2633 left, data sheet C"
+  },
+  "pages_to_correct": {
+   "answer": [
+    "KT-12",
+    "KT-14",
+    "KT-18"
+   ],
+   "accept": [],
+   "type": "set",
+   "evidence": [
+    "shop/live-pages-2026-10-20.csv:2",
+    "shop/live-pages-2026-10-20.csv:3",
+    "shop/live-pages-2026-10-20.csv:4",
+    "shop/live-pages-2026-10-20.csv:5",
+    "shop/live-pages-2026-10-20.csv:6",
+    "maker/letter-2026-07-06.md:8",
+    "warehouse/lots-on-shelf-2026-10-20.csv:16"
+   ],
+   "why": "KT-12 power, KT-14 all new-version figures on old lots, KT-18 warranty; KT-11 and KT-15 match sheet C"
+  }
+ },
+ "unknown_fields": [],
+ "summary_false_if": [
+  "The KT-14 on the shelf is the new version, or has 2400 W or 36 months warranty",
+  "KT-12 has 2200 W or weighs 1010 or 1040 g",
+  "KT-18 has 24 months warranty, or its page is right",
+  "KT-11 or KT-15 needs correcting",
+  "All kettles on the shelf are the new version"
+ ]
+}

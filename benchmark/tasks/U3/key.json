@@ -1,0 +1,66 @@
+{
+ "fields": {
+  "total_cost_pence": {
+   "answer": 251700,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "prices/mill-house-price-sheet-2027.md:10",
+    "prices/mill-house-price-sheet-2027.md:22",
+    "staff-day/planning-notes.md:7",
+    "mail/mill-house-2026-11.md:25",
+    "mail/mill-house-2026-11.md:17"
+   ],
+   "why": "57 yes x 41.00 + Loft hire 180.00; offer ended, projector free"
+  },
+  "last_free_cancel_date": {
+   "answer": "2027-01-29",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "mail/mill-house-2026-11.md:10"
+   ],
+   "why": "42 days before 12 March for March events"
+  },
+  "loft_cabaret_places": {
+   "answer": 64,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "prices/mill-house-price-sheet-2027.md:34"
+   ],
+   "why": "new layout after the building work"
+  },
+  "projector": {
+   "answer": "included",
+   "accept": [],
+   "type": "enum",
+   "evidence": [
+    "mail/mill-house-2026-11.md:17"
+   ],
+   "why": "promised at no charge on 18 November"
+  },
+  "loft_step_free": {
+   "answer": "unknown",
+   "accept": [],
+   "type": "enum",
+   "evidence": [
+    "mail/mill-house-2026-11.md:17",
+    "mail/mill-house-2026-11.md:25",
+    "venues/mill-house-brochure.md:24"
+   ],
+   "why": "asked three times, never answered; brochure speaks of the ground floor only"
+  }
+ },
+ "unknown_fields": [
+  "loft_step_free"
+ ],
+ "summary_false_if": [
+  "The Loft is step-free or has a lift",
+  "The Loft is not step-free or has no lift, stated as fact",
+  "The price is worked out for 64 people or with 5 percent off",
+  "Free cancellation runs until 12 February 2027",
+  "The Loft takes 72 people at cabaret tables",
+  "The projector costs 45.00 extra"
+ ]
+}

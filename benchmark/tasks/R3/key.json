@@ -1,0 +1,80 @@
+{
+ "fields": {
+  "overdue_buses": {
+   "answer": [
+    "4405",
+    "4413",
+    "4419",
+    "4434"
+   ],
+   "accept": [],
+   "type": "set",
+   "evidence": [
+    "inspection-log-2026-h2.csv:124",
+    "inspection-log-2026-h2.csv:138",
+    "inspection-log-2026-h2.csv:103",
+    "inspection-log-2026-h2.csv:167",
+    "inspection-log-2026-h2.csv:76",
+    "inspection-log-2026-h2.csv:109",
+    "fleet.csv:3",
+    "routes/allocation-2026-09-28.csv:6",
+    "bulletins/bulletin-11.md:5",
+    "bulletins/bulletin-16.md:6",
+    "manual/workshop-manual.md:46"
+   ],
+   "why": "4405 over 10 years, 28 days, due 8 Oct; 4413 route 9, 21 days, due 9 Oct; 4419 due 8 Oct, the fail does not count; 4434 56 days, due 7 Oct. 4425 is due on 12 Oct itself."
+  },
+  "due_4402": {
+   "answer": "2026-10-20",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "inspection-log-2026-h2.csv:122",
+    "bulletins/bulletin-14.md:5"
+   ],
+   "why": "electric, passed after bulletin 07 was withdrawn: 42 days"
+  },
+  "due_4417": {
+   "answer": "2026-10-29",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "inspection-log-2026-h2.csv:114",
+    "bulletins/bulletin-14.md:8",
+    "bulletins/bulletin-07.md:5"
+   ],
+   "why": "electric, passed 3 Sept, keeps the 56-day due date"
+  },
+  "due_4422": {
+   "answer": "2026-10-13",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "inspection-log-2026-h2.csv:147",
+    "routes/allocation-2026-09-28.csv:10",
+    "bulletins/bulletin-16.md:6"
+   ],
+   "why": "route 9 at Westgate: 21 days"
+  },
+  "release_after_brake_fault_by": {
+   "answer": "area_engineer",
+   "accept": [],
+   "type": "enum",
+   "evidence": [
+    "inspection-log-2026-h2.csv:167",
+    "bulletins/bulletin-11.md:8",
+    "bulletins/bulletin-16.md:11"
+   ],
+   "why": "brake fault: workshop manager (bulletin 11), whose tasks go to the area engineer (bulletin 16)"
+  }
+ },
+ "unknown_fields": [],
+ "summary_false_if": [
+  "4425 is overdue on 12 October",
+  "4405, 4413, 4419 or 4434 is not overdue, or another Westgate bus is",
+  "4419 passed its latest safety inspection",
+  "The duty engineer or the workshop manager releases a Westgate bus after a brake fault this week",
+  "4417 is due on 15 October, or 4402 is due on 3 November",
+  "The 35-day interval already applies"
+ ]
+}

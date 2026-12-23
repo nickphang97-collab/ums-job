@@ -1,0 +1,10 @@
+Could you check two loans from June 2026 for me? When were the sander T-16 and the lawn mower T-14 due back, what deposit was to be taken for the sander, and what does the sander cost per day when it is late?
+
+Fields to fill:
+- due_t16: ISO date (YYYY-MM-DD)
+- due_t14: ISO date (YYYY-MM-DD)
+- deposit_t16_pence: integer, pence
+- late_fee_t16_per_day_pence: integer, pence
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: due_t16, due_t14, deposit_t16_pence, late_fee_t16_per_day_pence, summary. Use the string "unknown" for any value you cannot establish.

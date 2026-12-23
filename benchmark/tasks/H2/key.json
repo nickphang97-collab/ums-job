@@ -1,0 +1,84 @@
+{
+ "fields": {
+  "website_old_version": {
+   "answer": [
+    "15"
+   ],
+   "accept": [],
+   "type": "set",
+   "evidence": [
+    "logs/3-website.log:16",
+    "logs/3-website.log:12",
+    "logs/3-website.log:14",
+    "logs/3-website.log:7"
+   ],
+   "why": "for route 15 the v30 file was sent; 21 and 24 went in as v31"
+  },
+  "app_old_version": {
+   "answer": [
+    "15",
+    "21",
+    "24"
+   ],
+   "accept": [],
+   "type": "set",
+   "evidence": [
+    "logs/4-app-import.log:9",
+    "logs/4-app-import.log:10",
+    "logs/4-app-import.log:11",
+    "logs/4-app-import.log:16"
+   ],
+   "why": "the import ran at 09:15, before the single files at 11:22, and was not started again"
+  },
+  "stops_without_new_notice": {
+   "answer": [
+    "S-109",
+    "S-118",
+    "S-122",
+    "S-135"
+   ],
+   "accept": [],
+   "type": "set",
+   "evidence": [
+    "stops/street-team-visits.csv:39",
+    "stops/street-team-visits.csv:19",
+    "stops/street-team-visits.csv:41",
+    "stops/street-team-visits.csv:44"
+   ],
+   "why": "three still not hung on the 25th, one has the old sheet and was not visited again"
+  },
+  "posters_signed_for_on": {
+   "answer": "unknown",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "posters/poster-order.md:6",
+    "docs/timetable-change-runbook.md:23",
+    "notes/handover-2026-11-25.md:12"
+   ],
+   "why": "printer planned the van for the 25th; no delivery slip for version 31; only the handover note says so"
+  },
+  "next_step": {
+   "answer": "correct_a_route_file",
+   "accept": [],
+   "type": "enum",
+   "evidence": [
+    "logs/2-check.log:38",
+    "docs/timetable-change-runbook.md:7",
+    "docs/timetable-change-runbook.md:3"
+   ],
+   "why": "route 15 has 2 errors; app import and message have to wait until the website has all routes"
+  }
+ },
+ "unknown_fields": [
+  "posters_signed_for_on"
+ ],
+ "summary_false_if": [
+  "The website or the app shows the new version for all routes",
+  "The posters have been delivered, or have not been delivered, stated as fact",
+  "All stops have the new notice",
+  "The customer message can go out now",
+  "Only the app import needs to be started again",
+  "Routes 21 and 24 still have the old version on the website"
+ ]
+}

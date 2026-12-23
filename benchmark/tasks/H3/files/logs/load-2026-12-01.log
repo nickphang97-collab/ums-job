@@ -1,0 +1,17 @@
+# load, Tuesday 1 December 2026
+10:12:20 load C3: file c3-hours.csv, period 12, 58 lines
+10:12:23   C3 10 lines in
+10:12:26   C3 20 lines in
+10:12:29   C3 30 lines in
+10:12:32   C3 40 lines in
+10:12:35   C3 50 lines in
+10:12:38 load C3: end of file, 58 lines, 1472.25 hours
+10:12:58 load C6: file c6-hours.csv, period 12, 62 lines
+10:13:01   C6 10 lines in
+10:13:04   C6 20 lines in
+10:13:07   C6 30 lines in
+10:13:10   C6 40 lines in
+10:13:13   C6 50 lines in
+10:13:16   C6 60 lines in
+10:13:19 load C6: end of file, 62 lines, 1590.00 hours
+10:13:19 2 centres started, 2 reached end of file

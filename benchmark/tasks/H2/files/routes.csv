@@ -1,0 +1,13 @@
+route,from,to,part
+3,Station,Airfield,1
+5,Harbour,Moor End,1
+8,Market,Quarry,1
+11,Station,Southgate,2
+12,Hospital,Lakeside,2
+14,Market,Fell View,2
+15,Station,Windmill,3
+21,College,Woodside,3
+24,Harbour,Old Town,3
+27,Hospital,Eastfield,4
+30,Market,Northpark,4
+33,Station,Reservoir,4

@@ -1,0 +1,16 @@
+{
+ "id": "569b9b20b6",
+ "task": "R1",
+ "arm": "A",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 16.4,
+ "turns": 13,
+ "output_tokens": 2527,
+ "input_tokens": 25975,
+ "denials": 0,
+ "answer": "**Fern Lane School (A-147, class E, zone C), draft D-882 for Thursday 17 September 2026**\n\n| Line | Units | Price each | Total |\n|---|---|---|---|\n| Levain round 800g (sourdough) | 14 | 310p | 4,340p |\n| Soft white roll | 24 | 35p | 840p |\n| Focaccia slab | 4 | 640p | 2,560p |\n| Plain scone | 6 | 78p | 468p |\n| **Goods** | **48** | | **8,208p (£82.08)** |\n\n- **Final order:** by **11:00 on Wednesday 16 September**. The order includes sourdough during the oven refit, so the whole order closes early (10 August memo). The usual time is 14:00.\n- **Minimum:** **36 units**. Schools are left out of the 60-unit minimum for zones C and D (18 May memo). Their 48 units clear it.\n- **Delivery:** **850p (£8.50)**, as the goods are under £120. The rise to 950p starts on 28 September. The total with delivery is 9,058p (£90.58).\n- **Unsold bread:** **60% credit** on the price paid, for bread and rolls handed back on the next delivery (10 August memo).\n\n**Before you ring**\n- **Date:** my system date is 23 December 2026, after this delivery date. I've answered as things stood for 17 September. If you really are ringing now, check what happened to D-882, as it isn't in the delivered list, which stops at 11 September.\n- **Scones:** the handbook excludes cakes and filled goods from returns but doesn't say whether scones count as bread. I wouldn't promise credit on them without checking.\n\n```json\n{\n  \"goods_total_pence\": 8208,\n  \"order_cutoff_time\": \"11:00\",\n  \"minimum_units\": 36,\n  \"delivery_charge_pence\": 850,\n  \"unsold_credit_percent\": 60,\n  \"summary\": \"Fern Lane School's order for Thursday 17 September 2026 comes to £82.08 for goods (48 units), plus £8.50 delivery. Because it includes sourdough, the final order is needed by 11:00 on Wednesday 16 September. The minimum for their account is 36 units. Unsold bread and rolls handed back on the next delivery are credited at 60% of the price paid.\"\n}\n```"
+}

@@ -1,0 +1,10 @@
+I have the late shift today. Which loads of linen are finished, which has to be washed again, which only needs drying, and on what date was the new soap signed for?
+
+Fields to fill:
+- finished_loads: sorted list of load numbers as strings
+- wash_again: sorted list of load numbers as strings
+- only_drying_left: sorted list of load numbers as strings
+- soap_signed_on: ISO date (YYYY-MM-DD)
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: finished_loads, wash_again, only_drying_left, soap_signed_on, summary. Use the string "unknown" for any value you cannot establish.

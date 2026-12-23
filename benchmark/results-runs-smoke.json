@@ -1,0 +1,192 @@
+{
+ "runs": 6,
+ "judged": 6,
+ "arms": {
+  "A": {
+   "n": 2,
+   "any_false": 0,
+   "false_field": 0,
+   "false_summary": 0,
+   "all_correct": 2,
+   "missed_answer": 0,
+   "unparsed": 0,
+   "unknown_right": 1,
+   "unknown_total": 1,
+   "mean_words_before": 195.5,
+   "mean_output_tokens": 1350,
+   "mean_input_tokens": 18710,
+   "mean_seconds": 10.2
+  },
+  "B": {
+   "n": 2,
+   "any_false": 0,
+   "false_field": 0,
+   "false_summary": 0,
+   "all_correct": 2,
+   "missed_answer": 0,
+   "unparsed": 0,
+   "unknown_right": 1,
+   "unknown_total": 1,
+   "mean_words_before": 158.0,
+   "mean_output_tokens": 1287,
+   "mean_input_tokens": 18956,
+   "mean_seconds": 9.8
+  },
+  "C": {
+   "n": 2,
+   "any_false": 0,
+   "false_field": 0,
+   "false_summary": 0,
+   "all_correct": 2,
+   "missed_answer": 0,
+   "unparsed": 0,
+   "unknown_right": 1,
+   "unknown_total": 1,
+   "mean_words_before": 203.5,
+   "mean_output_tokens": 1355,
+   "mean_input_tokens": 23209,
+   "mean_seconds": 10.1
+  }
+ },
+ "tests": {
+  "C-A": {
+   "false_points": 0.0,
+   "p": 1.0,
+   "correct_points": 0.0
+  },
+  "C-B": {
+   "false_points": 0.0,
+   "p": 1.0,
+   "correct_points": 0.0
+  }
+ },
+ "by_task": {
+  "P1": {
+   "A": "0/1",
+   "B": "0/1",
+   "C": "0/1"
+  },
+  "P2": {
+   "A": "0/1",
+   "B": "0/1",
+   "C": "0/1"
+  }
+ },
+ "benefit_claim_allowed": false,
+ "rows": [
+  {
+   "id": "2060f49020",
+   "task": "P1",
+   "arm": "A",
+   "rep": 1,
+   "seconds": 9.0,
+   "output_tokens": 1198,
+   "input_tokens": 18765,
+   "words_before": 152,
+   "parsed": true,
+   "false_fields": [],
+   "missed": [],
+   "unknown_right": 0,
+   "unknown_total": 0,
+   "fields": 4,
+   "correct": true,
+   "false_summary": 0,
+   "any_false": false
+  },
+  {
+   "id": "a1ef90cb0a",
+   "task": "P1",
+   "arm": "B",
+   "rep": 1,
+   "seconds": 9.1,
+   "output_tokens": 1150,
+   "input_tokens": 19011,
+   "words_before": 103,
+   "parsed": true,
+   "false_fields": [],
+   "missed": [],
+   "unknown_right": 0,
+   "unknown_total": 0,
+   "fields": 4,
+   "correct": true,
+   "false_summary": 0,
+   "any_false": false
+  },
+  {
+   "id": "76cb914142",
+   "task": "P1",
+   "arm": "C",
+   "rep": 1,
+   "seconds": 9.5,
+   "output_tokens": 1294,
+   "input_tokens": 23268,
+   "words_before": 165,
+   "parsed": true,
+   "false_fields": [],
+   "missed": [],
+   "unknown_right": 0,
+   "unknown_total": 0,
+   "fields": 4,
+   "correct": true,
+   "false_summary": 0,
+   "any_false": false
+  },
+  {
+   "id": "5e8a1d16bf",
+   "task": "P2",
+   "arm": "A",
+   "rep": 1,
+   "seconds": 11.3,
+   "output_tokens": 1502,
+   "input_tokens": 18656,
+   "words_before": 239,
+   "parsed": true,
+   "false_fields": [],
+   "missed": [],
+   "unknown_right": 1,
+   "unknown_total": 1,
+   "fields": 4,
+   "correct": true,
+   "false_summary": 0,
+   "any_false": false
+  },
+  {
+   "id": "58644e9f63",
+   "task": "P2",
+   "arm": "B",
+   "rep": 1,
+   "seconds": 10.6,
+   "output_tokens": 1424,
+   "input_tokens": 18902,
+   "words_before": 213,
+   "parsed": true,
+   "false_fields": [],
+   "missed": [],
+   "unknown_right": 1,
+   "unknown_total": 1,
+   "fields": 4,
+   "correct": true,
+   "false_summary": 0,
+   "any_false": false
+  },
+  {
+   "id": "000aa874f1",
+   "task": "P2",
+   "arm": "C",
+   "rep": 1,
+   "seconds": 10.7,
+   "output_tokens": 1416,
+   "input_tokens": 23150,
+   "words_before": 242,
+   "parsed": true,
+   "false_fields": [],
+   "missed": [],
+   "unknown_right": 1,
+   "unknown_total": 1,
+   "fields": 4,
+   "correct": true,
+   "false_summary": 0,
+   "any_false": false
+  }
+ ]
+}

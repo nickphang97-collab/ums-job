@@ -1,0 +1,47 @@
+{
+ "fields": {
+  "due_t16": {
+   "answer": "2026-06-15",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "issues-june.csv:3",
+    "notices/2026-06.md:3"
+   ],
+   "why": "power tool, 5 days from 8 June"
+  },
+  "due_t14": {
+   "answer": "2026-06-18",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "issues-june.csv:4",
+    "notices/2026-06.md:3"
+   ],
+   "why": "lawn mower keeps 7 days"
+  },
+  "deposit_t16_pence": {
+   "answer": 4000,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "notices/2026-04.md:3"
+   ],
+   "why": "raised from 13 April"
+  },
+  "late_fee_t16_per_day_pence": {
+   "answer": 100,
+   "accept": [],
+   "type": "int",
+   "evidence": [
+    "rules/lending.md:5"
+   ],
+   "why": "rule 3 unchanged"
+  }
+ },
+ "unknown_fields": [],
+ "summary_false_if": [
+  "The sander was due on 17 June",
+  "The deposit was 30.00"
+ ]
+}

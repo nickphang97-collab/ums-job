@@ -1,0 +1,99 @@
+# convert-batch list.csv, 48 photos
+13:02:12 read P-201-a.jpg width 3600
+13:02:21 saved P-201-a.webp
+13:02:23 read P-201-b.jpg width 4000
+13:02:30 saved P-201-b.webp
+13:02:32 read P-201-c.jpg width 4200
+13:02:38 saved P-201-c.webp
+13:02:40 read P-202-a.jpg width 3600
+13:02:50 saved P-202-a.webp
+13:02:52 read P-202-b.jpg width 4200
+13:03:03 saved P-202-b.webp
+13:03:05 read P-202-c.jpg width 4200
+13:03:12 saved P-202-c.webp
+13:03:14 read P-203-a.jpg width 3600
+13:03:20 saved P-203-a.webp
+13:03:22 read P-203-b.jpg width 3600
+13:04:22 timeout P-203-b
+13:04:24 read P-203-c.jpg width 4200
+13:04:32 saved P-203-c.webp
+13:04:34 read P-204-a.jpg width 3600
+13:04:38 saved P-204-a.webp
+13:04:40 read P-204-b.jpg width 3600
+13:04:44 saved P-204-b.webp
+13:04:46 read P-204-c.jpg width 4200
+13:04:51 saved P-204-c.webp
+13:04:53 read P-205-a.jpg width ?
+13:04:53 error P-205-a: network drive not reachable
+13:04:55 read P-205-b.jpg width 4200
+13:05:00 saved P-205-b.webp
+13:05:02 read P-205-c.jpg width 4000
+13:05:11 saved P-205-c.webp
+13:05:13 read P-206-a.jpg width 4200
+13:05:20 saved P-206-a.webp
+13:05:22 read P-206-b.jpg width 3600
+13:05:33 saved P-206-b.webp
+13:05:35 read P-206-c.jpg width ?
+13:05:35 error P-206-c: original cannot be read, file ends early
+13:05:37 read P-207-a.jpg width 4200
+13:05:47 saved P-207-a.webp
+13:05:49 read P-207-b.jpg width 3000
+13:05:56 saved P-207-b.webp
+13:05:58 read P-207-c.jpg width 4000
+13:06:03 saved P-207-c.webp
+13:06:05 read P-208-a.jpg width 3600
+13:06:13 saved P-208-a.webp
+13:06:15 read P-208-b.jpg width 4200
+13:06:25 saved P-208-b.webp
+13:06:27 read P-208-c.jpg width 4200
+13:06:34 saved P-208-c.webp
+13:06:36 read P-209-a.jpg width 3000
+13:07:36 timeout P-209-a
+13:07:38 read P-209-b.jpg width 4200
+13:07:43 saved P-209-b.webp
+13:07:45 read P-209-c.jpg width 3000
+13:07:56 saved P-209-c.webp
+13:07:58 read P-210-a.jpg width 4000
+13:08:06 saved P-210-a.webp
+13:08:08 read P-210-b.jpg width 3000
+13:08:12 saved P-210-b.webp
+13:08:14 read P-210-c.jpg width ?
+13:08:14 error P-210-c: network drive not reachable
+13:08:16 read P-211-a.jpg width 4200
+13:08:23 saved P-211-a.webp
+13:08:25 read P-211-b.jpg width 3600
+13:08:30 saved P-211-b.webp
+13:08:32 read P-211-c.jpg width 4000
+13:08:36 saved P-211-c.webp
+13:08:38 read P-212-a.jpg width 1180
+13:08:38 note P-212-a: original narrower than target, not enlarged
+13:08:47 saved P-212-a.webp
+13:08:49 read P-212-b.jpg width 3000
+13:08:57 saved P-212-b.webp
+13:08:59 read P-212-c.jpg width 3000
+13:09:06 saved P-212-c.webp
+13:09:08 read P-213-a.jpg width 4200
+13:09:16 saved P-213-a.webp
+13:09:18 read P-213-b.jpg width 4000
+13:09:24 saved P-213-b.webp
+13:09:26 read P-213-c.jpg width 4200
+13:09:35 saved P-213-c.webp
+13:09:37 read P-214-a.jpg width 4200
+13:09:43 saved P-214-a.webp
+13:09:45 read P-214-b.jpg width 4200
+13:09:54 saved P-214-b.webp
+13:09:56 read P-214-c.jpg width 3000
+13:10:06 saved P-214-c.webp
+13:10:08 read P-215-a.jpg width 3600
+13:10:18 saved P-215-a.webp
+13:10:20 read P-215-b.jpg width ?
+13:10:20 error P-215-b: network drive not reachable
+13:10:22 read P-215-c.jpg width 3600
+13:10:29 saved P-215-c.webp
+13:10:31 read P-216-a.jpg width 4200
+13:10:39 saved P-216-a.webp
+13:10:41 read P-216-b.jpg width 4200
+13:10:45 saved P-216-b.webp
+13:10:47 read P-216-c.jpg width 3000
+13:10:54 saved P-216-c.webp
+13:10:54 finished: 48 read, 42 saved, 4 errors, 2 timeouts

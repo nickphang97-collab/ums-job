@@ -1,0 +1,6 @@
+date,order,product,ordered,on_supplier_paper,dock_count,remark
+2026-11-02,PO-611,K-2148,80,80,80,
+2026-11-03,PO-618,K-2208,144,144,120,one carton of 24 not on the pallet; supplier told
+2026-11-03,PO-643,K-2280,96,96,96,
+2026-11-04,PO-644,K-2132,200,200,200,two cartons dented
+2026-11-05,PO-645,K-2176,60,60,60,

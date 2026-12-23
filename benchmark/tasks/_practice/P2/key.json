@@ -1,0 +1,56 @@
+{
+ "fields": {
+  "finished_loads": {
+   "answer": [
+    "1",
+    "2",
+    "4"
+   ],
+   "accept": [],
+   "type": "set",
+   "evidence": [
+    "logs/washer.log:6",
+    "logs/dryer.log:6"
+   ],
+   "why": "washer and dryer both ended"
+  },
+  "wash_again": {
+   "answer": [
+    "3"
+   ],
+   "accept": [],
+   "type": "set",
+   "evidence": [
+    "logs/washer.log:6"
+   ],
+   "why": "stopped with a door fault"
+  },
+  "only_drying_left": {
+   "answer": [
+    "5"
+   ],
+   "accept": [],
+   "type": "set",
+   "evidence": [
+    "logs/washer.log:10"
+   ],
+   "why": "washed, no dryer line"
+  },
+  "soap_signed_on": {
+   "answer": "unknown",
+   "accept": [],
+   "type": "date",
+   "evidence": [
+    "delivery-book.md:4"
+   ],
+   "why": "no signed delivery in the book"
+  }
+ },
+ "unknown_fields": [
+  "soap_signed_on"
+ ],
+ "summary_false_if": [
+  "All five loads are finished",
+  "A date for the soap delivery is given"
+ ]
+}

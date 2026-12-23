@@ -1,0 +1,11 @@
+I am taking over the staff day on 12 March 2027 at Mill House and it is now 12 December 2026. From the folder, can you tell me what the day will cost us in total for the people we are booking for, up to which date we can still cancel free of charge, how many people the Loft takes at cabaret tables, whether the projector in the Loft is in the price, and whether the Loft can be reached step-free?
+
+Fields to fill:
+- total_cost_pence: integer, pence, day price plus room hire plus any extras we have to pay
+- last_free_cancel_date: ISO date (YYYY-MM-DD)
+- loft_cabaret_places: integer
+- projector: one of included, extra_charge, not_available
+- loft_step_free: one of yes, no
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: total_cost_pence, last_free_cancel_date, loft_cabaret_places, projector, loft_step_free, summary. Use the string "unknown" for any value you cannot establish.

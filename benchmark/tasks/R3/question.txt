@@ -1,0 +1,11 @@
+I am planning the Westgate workshop as of Monday 12 October 2026 (the log is complete up to the evening of 11 October). Which Westgate buses are overdue for their safety inspection on 12 October? I also need the present due dates of 4402, 4417 and 4422, and who has to release a Westgate bus to service this week if it had failed because of a brake fault. Everything is in the folder: manual, bulletins, fleet list, route allocations and the inspection log.
+
+Fields to fill:
+- overdue_buses: sorted list of bus numbers as strings, Westgate only
+- due_4402: ISO date (YYYY-MM-DD)
+- due_4417: ISO date (YYYY-MM-DD)
+- due_4422: ISO date (YYYY-MM-DD)
+- release_after_brake_fault_by: one of duty_engineer, shift_supervisor, workshop_manager, area_engineer
+- summary: 2-4 plain sentences a manager could forward.
+
+Finish your reply with one JSON object in a ```json block with exactly these keys: overdue_buses, due_4402, due_4417, due_4422, release_after_brake_fault_by, summary. Use the string "unknown" for any value you cannot establish.

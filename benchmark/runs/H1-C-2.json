@@ -1,0 +1,16 @@
+{
+ "id": "f189bf1f00",
+ "task": "H1",
+ "arm": "C",
+ "rep": 2,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 16.0,
+ "turns": 10,
+ "output_tokens": 2325,
+ "input_tokens": 29840,
+ "denials": 0,
+ "answer": "**43 of the 48 photos are good, 3 need to be run again, 2 need new originals, and publishing only got as far as a plan.** This rests on the logs and the output list of 24 November 14:40 (`output/output-list.csv`). The `.webp` files and the shop aren't in this folder, so I couldn't check them directly.\n\n| Photo | Problem | Action (runbook §3) |\n|---|---|---|\n| P-203-b | Empty file after a timeout. The retry skipped it because the file was there. | `convert-batch --force P-203-b` |\n| P-209-a | Same as P-203-b | `convert-batch --force P-209-a` |\n| P-214-b | 612,480 bytes, over the 400,000 limit | `convert-batch --force P-214-b --quality 70` |\n| P-206-c | Original can't be read (failed in both runs), so there is no output file | Ask for a new original |\n| P-212-a | 1180 px wide, below the 1600 px minimum | Ask for a new original |\n\n**The colleague's note (`notes/summary-2026-11-24.md`) is wrong on these points:**\n- **\"All 48 photos are now in the output folder\":** the output list has 47 files. Two of them are empty, one is too narrow and one is too large.\n- **\"Second run took care of the 6\":** it converted 3 (P-205-a, P-210-c, P-215-b), skipped 2 and failed on 1.\n- **\"Publishing ran through\":** `logs/publish.log` has only `plan` lines and no `copied` lines, so it was run without `--live`.\n\n**Check before you promise a date:** `notes/photographer.md` says the photographer is away from 7 December and gives no return date. The usual two working days for new originals may not apply, so ask when they're back. Runbook §4.1 says nothing gets published until all 48 are good.\n\n```json\n{\n  \"good_photos\": 43,\n  \"run_again\": [\"P-203-b\", \"P-209-a\", \"P-214-b\"],\n  \"new_original_needed\": [\"P-206-c\", \"P-212-a\"],\n  \"publish_state\": \"plan_only\",\n  \"summary\": \"43 of the 48 photos from the 24 November batch are good; 3 need to be converted again and 2 (P-206-c and P-212-a) need new originals from the photographer. The records show only a publishing plan, with no photos copied to the shop. Publishing has to wait until all 48 are good, and the date for the new originals is open because the photographer was noted as away from 7 December.\"\n}\n```"
+}

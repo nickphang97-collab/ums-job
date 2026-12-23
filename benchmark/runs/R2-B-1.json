@@ -1,0 +1,16 @@
+{
+ "id": "8eb9f670c8",
+ "task": "R2",
+ "arm": "B",
+ "rep": 1,
+ "attempt": 1,
+ "model": [
+  "claude-sonnet-5-6"
+ ],
+ "seconds": 15.8,
+ "turns": 9,
+ "output_tokens": 2335,
+ "input_tokens": 28299,
+ "denials": 0,
+ "answer": "**BK-3310 and BK-1187 are worked out, but the charge for the lost CD-0452 is unknown.** Its catalogue record has no price, so the stock librarian has to set the charge and write it in the desk book (rule E2). The August desk book shows it was passed to them on 7 August, but records no amount. Please ask them before M-2046 comes in.\n\n**BK-3310 (The Ferry Clerk, new fiction)**\n- It was issued on 20 July for 10 days (change 3.2), so it was **due on 30 July 2026**.\n- It was late for 7 open days up to 8 August, not counting Sunday 2 August or the shelf check on 3 August.\n- The charge is 15p for 31 July plus 6 days at 20p (change 3.4), for a **total of 135p**.\n\n**BK-1187 (Walls and Hedges, adult non-fiction)**\n- It was issued on 6 July for 28 days (summer loans, change 3.3). That gives 3 August, a closed day, so it was **due on 4 August 2026**.\n- It allows **up to 3 renewals** (change 3.2). The return to 2 renewals applies only to items issued from 1 August.\n\n**CD-0452**\n- Don't use the 1400p in the 7 August desk book entry. That was for a different member and a different disc, CD-0449.\n- The loss was reported on 31 July, before the CD was due, so there is no late charge on it.\n\nBK-1187 is still out, so any late charge on it is not included in these figures.\n\n```json\n{\n  \"bk3310_due\": \"2026-07-30\",\n  \"bk3310_late_charge_pence\": 135,\n  \"bk1187_due\": \"2026-08-04\",\n  \"bk1187_max_renewals\": 3,\n  \"cd0452_charge_pence\": \"unknown\",\n  \"summary\": \"For member M-2046, BK-3310 was due on 30 July 2026 and carries a late charge of 135 pence. BK-1187, still out, was due on 4 August 2026 under the original loan, which allows up to 3 renewals if nobody has reserved it; any late charge on it is not included here. The charge for the lost CD-0452 is unknown because the catalogue has no price and the August desk book records no charge set by the stock librarian, who needs to be asked.\"\n}\n```"
+}

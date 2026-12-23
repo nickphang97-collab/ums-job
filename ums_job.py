@@ -130,9 +130,16 @@ def fingerprints(job, stage, key):
 def work_dir(job, stage):
     root = root_of(job)
     folder = root / stage.get("cwd", ".")
-    if not inside(root, folder).is_dir():
+    real = inside(root, folder)
+    if folder.is_symlink() or any(
+        parent.is_symlink()
+        for parent in folder.parents
+        if parent != root and root in parent.parents
+    ):
+        raise JobError(f"cwd must not be a symlink: {folder}")
+    if not folder.is_dir():
         raise JobError(f"cwd is not a folder: {folder}")
-    return folder
+    return real
 
 
 def check_paths(job, stage, job_path):
@@ -717,6 +724,10 @@ def cmd_decide(args):
 
 def cmd_resolve(args):
     """Record the answer to an open decision."""
+    if not is_text(args.answer):
+        raise JobError("a non-empty answer is required")
+    if not is_text(args.by):
+        raise JobError("a non-empty --by name is required")
     with locked(args.job) as job:
         for item in job["decisions"]:
             if item["id"] == args.decision:

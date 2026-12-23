@@ -464,7 +464,8 @@ def attempt(stop, out, workspace, packet_bytes, prompt, client_argv, resume, rec
             receipt['status'] = 'FAILED'
         receipt['error'] = str(error)
         if proc is not None:
-            receipt['owned_process_state'] = stop_owned(proc)
+            if 'owned_process_state' not in receipt:
+                receipt['owned_process_state'] = stop_owned(proc)
             if receipt['owned_process_state'] != 'EXITED':
                 receipt['status'] = 'STOP_UNCONFIRMED'
             receipt['exit_code'] = proc.returncode

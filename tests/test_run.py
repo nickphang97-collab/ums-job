@@ -383,6 +383,15 @@ class RunTests(unittest.TestCase):
         self.assertEqual(argv.call_args.args[3],1)  # whole seconds left, rounded up
         self.assertEqual(json.loads((Path(args.out)/'receipt.json').read_text())['status'],'CANCELLED_OR_TIMEOUT')
 
+    def test_unconfirmed_cleanup_after_normal_exit_calls_stop_once(self):
+        root,source,args=self.setup_case()
+        with patch.object(runner,'argv_for',return_value=['true']), \
+             patch.object(runner,'stop_owned',return_value='UNCONFIRMED') as stop_mock, \
+             contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(runner.run(args),1)
+        self.assertEqual(stop_mock.call_count,1)
+        self.assertEqual(json.loads((Path(args.out)/'receipt.json').read_text())['status'],'STOP_UNCONFIRMED')
+
     def test_simultaneous_starts_respect_the_limit(self):
         root,source,args=self.setup_case(model='inherit')
         env=self._fake_client('cat >/dev/null\ntouch "$FLAGS/started-$$"\n'

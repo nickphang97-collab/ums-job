@@ -639,6 +639,18 @@ class FolderTests(JobCase):
         self.assertEqual(result.returncode, 1, result.stdout)
         self.assertIn("job file must be outside", result.stdout)
 
+    def test_symlink_cwd_is_refused(self):
+        (self.root / "real_dir").mkdir()
+        (self.root / "link_dir").symlink_to("real_dir")
+        self.start(tool(cwd="link_dir"))
+        self.refused("run", self.job, message="cwd must not be a symlink")
+
+    def test_resolve_refuses_empty_answer_or_by(self):
+        self.start(tool())
+        decision_id = self.ok("decide", self.job, "make", "Ship it?", "make.txt").strip()
+        self.refused("resolve", self.job, decision_id, "   ", "--by", "ann", message="non-empty answer")
+        self.refused("resolve", self.job, decision_id, "yes", "--by", "   ", message="non-empty --by")
+
 
 class JobFileTests(JobCase):
     def test_lock_links_do_not_destroy_other_files(self):

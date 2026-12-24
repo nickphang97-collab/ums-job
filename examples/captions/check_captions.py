@@ -1,4 +1,5 @@
 """Check captions.txt against narration.txt. Exit 1 and list every broken rule."""
+import re
 import sys
 from pathlib import Path
 
@@ -16,7 +17,7 @@ for number, caption in enumerate(captions, 1):
         problems.append(f"line {number} has {len(caption)} characters: {caption}")
     if caption.split() and caption.split()[-1].lower() in WEAK_ENDINGS:
         problems.append(f"line {number} ends with a weak word: {caption}")
-    if any(mark in caption for mark in (". ", "! ", "? ")):
+    if re.search(r"[.!?][\"'”’)]* ", caption):
         problems.append(f"line {number} crosses a sentence end: {caption}")
 
 if " ".join(captions).split() != " ".join(sentences).split():

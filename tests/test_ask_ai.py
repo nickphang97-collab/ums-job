@@ -93,23 +93,65 @@ class AskAiTest(unittest.TestCase):
         state = json.loads(self.job.read_text(encoding="utf-8"))
         self.assertEqual(state["stages"]["summary"]["attempts"], [])
 
-    def test_caption_check_refuses_blank_lines_and_tabs(self):
+    def test_indentation_and_a_new_output_folder_are_kept(self):
+        template = self.work / "job.template.json"
+        plan = json.loads(template.read_text(encoding="utf-8"))
+        plan["plan"][1].update(outputs=["new/summary.txt"], accept="grep -q '^    indented$' new/summary.txt")
+        template.write_text(json.dumps(plan), encoding="utf-8")
+        self.job = self.work / "second.json"
+        self.call("ums_job.py", "init", template, self.job)
+        self.call("ums_job.py", "run", self.job)
+        done = self.ask(["    indented"], "--tries", "1")
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+
+    def test_stage_with_two_outputs_is_refused_before_asking(self):
+        template = self.work / "job.template.json"
+        plan = json.loads(template.read_text(encoding="utf-8"))
+        plan["plan"][1]["outputs"] = ["summary.txt", "other.txt"]
+        template.write_text(json.dumps(plan), encoding="utf-8")
+        self.job = self.work / "second.json"
+        self.call("ums_job.py", "init", template, self.job)
+        self.call("ums_job.py", "run", self.job)
+        done = self.ask([GOOD])
+        self.assertIn("exactly one output file", done.stderr)
+        self.assertFalse((self.client / "prompt-0").exists())
+
+    def test_caption_check_names_every_broken_rule(self):
         folder = self.home / "captions"
         shutil.copytree(REPO / "examples" / "captions", folder)
         (folder / "narration.txt").write_text(
             "We saw the light at dawn, all of us.\nThey all went home before it was dark.\n", encoding="utf-8")
+        good = ["We saw the light", "at dawn, all of us.", "They all went home", "before it was dark."]
         cases = {
-            "good": (0, ["We saw the light", "at dawn, all of us.", "They all went home", "before it was dark."]),
-            "blank": (1, ["We saw the light", " " * 16, "at dawn, all of us."]),
-            "tab": (1, ["We saw the light", "at dawn, all of us.\tThey", "all went home", "before it was dark."]),
+            "": good,
+            "extra spaces or tabs": [good[0], " " * 16, *good[1:]],
+            "extra spaces or tabs, ": [good[0], good[1] + "\tThey", "all went home before", "it was dark."],
+            "has 7 characters": ["We saw ", *good[1:]],
+            "has 36 characters": ["We saw the light at dawn, all of us.", *good[2:]],
+            "ends with a weak word": ["We saw the light at dawn, all of", "us.", *good[2:]],
+            "crosses a sentence end": [good[0], good[1] + " They", "all went home before", "it was dark."],
+            "the words are not the same": [good[0], good[1], good[2]],
         }
-        for name, (code, lines) in cases.items():
-            with self.subTest(name):
+        for message, lines in cases.items():
+            with self.subTest(message or "good"):
                 (folder / "captions.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
                 done = subprocess.run([sys.executable, "-B", "check_captions.py"], cwd=folder,
                                       capture_output=True, text=True)
-                self.assertEqual(done.returncode, code, done.stderr)
-                self.assertEqual("extra spaces or tabs" in done.stderr, bool(code))
+                self.assertEqual(done.returncode, 1 if message else 0, done.stderr)
+                self.assertIn(message, done.stderr)
+
+    def test_caption_check_sees_a_sentence_end_inside_quotes(self):
+        folder = self.home / "captions"
+        shutil.copytree(REPO / "examples" / "captions", folder)
+        for close in ('"', "”", "'", "’", ")"):
+            with self.subTest(close):
+                lines = [f"She said go home.{close} They", "all left the pier."]
+                (folder / "narration.txt").write_text(" ".join(lines) + "\n", encoding="utf-8")
+                (folder / "captions.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+                done = subprocess.run([sys.executable, "-B", "check_captions.py"], cwd=folder,
+                                      capture_output=True, text=True)
+                self.assertEqual(done.returncode, 1)
+                self.assertIn("crosses a sentence end", done.stderr)
 
     def test_model_is_passed_on(self):
         self.ask([GOOD], "--model", "some-model")

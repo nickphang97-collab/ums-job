@@ -3,6 +3,7 @@
 UMS is a small job runner for work shared between scripts, AI agents and people.
 One JSON file holds the plan, who is working on what, and the check each step must pass.
 A worker cannot mark its own step done: the runner runs the stored check and records the result.
+If an input changes later, the finished step is marked stale. See it with [Grok as the worker](#grok-as-the-worker).
 
 It also includes a helper that sends one work packet to an AI command-line client, a short rules template and
 three short skills. Everything is Python 3.9+ standard library. There is nothing to install.
@@ -62,6 +63,57 @@ summary        STALE     worker tries=2 me 0.0
 An AI agent does the same three steps: claim, write, submit. `python3 ums_job.py packet "$job"` prints its work order: the brief, the
 declared files, the acceptance command and what earlier attempts got wrong. This work order is not a packet for
 `peer/run.py`, which has [its own format](#sending-a-packet-to-an-ai-client-peerrunpy).
+
+## Grok as the worker
+
+In [examples/captions](examples/captions) the worker is Grok. It splits a narration into captions of 16 to 28 characters without
+changing a word, and a script checks every rule. You need the [Grok Build](https://grok.com/product/build) command line, logged in. Run
+this from the folder that holds this README:
+
+```sh
+demo=$(mktemp -d)
+cp examples/captions/* "$demo"
+job="$demo/job.json"
+
+python3 ums_job.py init "$demo/job.template.json" "$job"
+python3 examples/ask_ai.py "$job" captions --to grok --model grok-4.7-build-fast
+python3 ums_job.py status "$job"
+
+# Someone edits the script after the captions were accepted.
+sed -i 's/two miles/three miles/' "$demo/narration.txt"    # on a Mac: sed -i ''
+python3 ums_job.py status "$job"
+
+# Grok does it again, and the check runs again.
+python3 examples/ask_ai.py "$job" captions --to grok --model grok-4.7-build-fast
+python3 ums_job.py status "$job"
+```
+
+Output from a real run on 2026-12-24:
+
+```text
+init /tmp/tmp.yBGJDYPX7X/job.json
+try 1: grok answered in 53 s -> VERIFIED
+captions       VERIFIED  worker tries=1 grok 52.6
+captions       STALE     worker tries=1 grok 52.6
+try 1: grok answered in 41 s -> VERIFIED
+captions       VERIFIED  worker tries=2 grok 41.2
+```
+
+`ask_ai.py` claims the stage, sends the brief and the input files to the client, writes the answer and submits it. If the check refuses the
+answer, the next try includes the checker's message. **The vendor sees all of that text**, so keep private data out of the files and out
+of what the checker prints. It takes `--to claude`, `codex` or `gemini` too, but we have only run this example
+live with Grok.
+
+We ran the first step 10 times with each of two models on that day, 3 at a time:
+
+| Model | Accepted on the first try | Median time (range) |
+|---|---|---|
+| `grok-4.7` (default) | 10 of 10 | 75 s (52 to 108) |
+| `grok-4.7-build-fast` | 10 of 10 | 51 s (31 to 74) |
+
+Grok was never refused in these runs, so they do not show the retry helping. The retry is tested only with a fake client. This is
+one small task, not a benchmark. These are our own notes; the raw runs are not in this repository. After those runs we made the check
+stricter about spaces and added that rule to the brief. All 20 saved answers also pass the stricter check.
 
 ## Commands
 

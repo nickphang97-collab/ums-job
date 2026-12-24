@@ -1,0 +1,14 @@
+{
+  "job": "captions",
+  "root": ".",
+  "plan": [
+    {
+      "id": "captions",
+      "kind": "worker",
+      "brief": "brief.md",
+      "inputs": ["narration.txt", "brief.md", "check_captions.py"],
+      "outputs": ["captions.txt"],
+      "accept": "python3 check_captions.py"
+    }
+  ]
+}
